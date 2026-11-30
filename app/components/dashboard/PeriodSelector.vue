@@ -107,7 +107,7 @@ const selectPreset = (val: AnalyticsPreset) => {
         class="px-3 py-1.5 text-xs font-bold rounded-lg transition-all min-h-[32px] flex items-center justify-center cursor-pointer disabled:opacity-50 disabled:cursor-not-allowed"
         :class="[
           modelValue.key === p.value
-            ? 'bg-white text-[#09357a] shadow-xs'
+            ? 'bg-white text-[#0a2d61] shadow-xs'
             : 'text-slate-600 hover:text-slate-900 hover:bg-slate-200/60',
         ]"
         @click="selectPreset(p.value)"
@@ -125,7 +125,7 @@ const selectPreset = (val: AnalyticsPreset) => {
         class="px-3 py-1.5 text-xs font-bold rounded-lg transition-all min-h-[32px] flex items-center justify-center gap-1.5 cursor-pointer disabled:opacity-50 disabled:cursor-not-allowed"
         :class="[
           isCustom || open
-            ? 'bg-white text-[#09357a] shadow-xs'
+            ? 'bg-white text-[#0a2d61] shadow-xs'
             : 'text-slate-600 hover:text-slate-900 hover:bg-slate-200/60',
         ]"
         @click="togglePopover"
@@ -152,7 +152,7 @@ const selectPreset = (val: AnalyticsPreset) => {
             v-model="draftFrom"
             type="date"
             :max="draftTo || today"
-            class="w-full h-9 rounded-md border border-slate-300 px-2 text-xs text-slate-900 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#09357a]"
+            class="w-full h-9 rounded-md border border-slate-300 px-2 text-xs text-slate-900 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0a2d61]"
           >
         </label>
         <label class="space-y-1">
@@ -162,7 +162,7 @@ const selectPreset = (val: AnalyticsPreset) => {
             type="date"
             :min="draftFrom"
             :max="today"
-            class="w-full h-9 rounded-md border border-slate-300 px-2 text-xs text-slate-900 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#09357a]"
+            class="w-full h-9 rounded-md border border-slate-300 px-2 text-xs text-slate-900 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0a2d61]"
           >
         </label>
       </div>
@@ -182,7 +182,7 @@ const selectPreset = (val: AnalyticsPreset) => {
         <button
           type="button"
           :disabled="!!validationError"
-          class="px-3 py-1.5 text-xs font-bold text-white bg-[#09357a] rounded-lg hover:bg-[#072a61] disabled:opacity-50 disabled:cursor-not-allowed"
+          class="px-3 py-1.5 text-xs font-bold text-white bg-[#0a2d61] rounded-lg hover:bg-[#071f45] disabled:opacity-50 disabled:cursor-not-allowed"
           @click="applyCustom"
         >
           Aplicar

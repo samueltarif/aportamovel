@@ -141,7 +141,7 @@ function switchTab(tab: 'before' | 'after' | 'all') {
         type="button"
         :class="[
           'w-20 h-14 rounded-xl overflow-hidden border-2 transition-all flex-shrink-0',
-          activeIndex === idx ? 'border-[#09357a] scale-105 shadow-md ring-2 ring-blue-200' : 'border-slate-200 opacity-60 hover:opacity-100'
+          activeIndex === idx ? 'border-[#0a2d61] scale-105 shadow-md ring-2 ring-blue-200' : 'border-slate-200 opacity-60 hover:opacity-100'
         ]"
         @click="activeIndex = idx"
       >

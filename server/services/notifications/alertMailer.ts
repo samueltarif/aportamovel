@@ -4,7 +4,7 @@
  * Configuração (variáveis de ambiente na Vercel):
  *  - RESEND_API_KEY      chave do Resend (secreta)
  *  - LEAD_ALERT_EMAILS   destinatários separados por vírgula
- *  - ALERT_FROM          remetente (opcional; padrão "A Portamóvel <avisos@aportamovel.com.br>")
+ *  - ALERT_FROM          remetente (opcional; padrão "APORTASEG <avisos@aportamovel.com.br>")
  *
  * Nunca lança erro nem atrasa o visitante além de alguns segundos: sem configuração, não envia.
  */
@@ -40,7 +40,7 @@ export function buildAlertHtml(title: string, fields: AlertField[], panelUrl: st
   return `<!doctype html><html><body style="margin:0;background:#f1f5f9;font-family:Arial,Helvetica,sans-serif">
 <div style="max-width:560px;margin:0 auto;padding:24px">
   <div style="background:#ffffff;border-radius:12px;padding:24px;border-top:4px solid #c8102e">
-    <p style="margin:0 0 4px;font-size:12px;color:#64748b;text-transform:uppercase;letter-spacing:.05em">A Portamóvel · aviso do site</p>
+    <p style="margin:0 0 4px;font-size:12px;color:#64748b;text-transform:uppercase;letter-spacing:.05em">APORTASEG · aviso do site</p>
     <h1 style="margin:0 0 16px;font-size:20px;color:#09357a">${escapeHtml(title)}</h1>
     <table style="border-collapse:collapse;font-size:14px">${rows}</table>
     <p style="margin:24px 0 0"><a href="${escapeHtml(panelUrl)}" style="display:inline-block;background:#09357a;color:#ffffff;text-decoration:none;padding:12px 18px;border-radius:8px;font-weight:700;font-size:14px">${escapeHtml(buttonLabel)}</a></p>
@@ -61,7 +61,7 @@ export async function sendAlert(subject: string, html: string, text: string): Pr
       method: 'POST',
       headers: { 'Authorization': `Bearer ${apiKey}`, 'Content-Type': 'application/json' },
       body: JSON.stringify({
-        from: process.env.ALERT_FROM || 'A Portamóvel <avisos@aportamovel.com.br>',
+        from: process.env.ALERT_FROM || 'APORTASEG <avisos@aportamovel.com.br>',
         to,
         subject: subject.slice(0, 180),
         html,

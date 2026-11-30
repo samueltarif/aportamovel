@@ -12,22 +12,22 @@
         <!-- Left Content Column -->
         <div class="lg:col-span-6 space-y-5 sm:space-y-6">
           <!-- Red Badge -->
-          <div class="inline-flex items-center space-x-2 px-3.5 py-1.5 rounded-full bg-[#b91c1c] text-white text-xs font-black uppercase tracking-widest shadow-sm">
+          <div class="inline-flex items-center space-x-2 px-3.5 py-1.5 rounded-full bg-[#0b7a1f] text-white text-xs font-black uppercase tracking-widest shadow-sm">
             <span>SERRALHERIA ESPECIALIZADA</span>
           </div>
 
           <!-- Main Title -->
-          <h1 class="text-xl sm:text-3xl lg:text-4xl font-extrabold text-[#09357a] leading-tight tracking-tight uppercase">
+          <h1 class="text-xl sm:text-3xl lg:text-4xl font-extrabold text-[#0a2d61] leading-tight tracking-tight uppercase">
             MANUTENÇÃO • REFORMA • RECUPERAÇÃO • REPINTURA
           </h1>
 
           <!-- Subtitle -->
           <div class="space-y-3">
-            <p class="text-base sm:text-lg text-[#b91c1c] font-extrabold tracking-wide">
+            <p class="text-base sm:text-lg text-[#0b7a1f] font-extrabold tracking-wide">
               "Não Substitua. Recupere, renove e valorize o patrimônio do seu condomínio."
             </p>
             <p class="text-base sm:text-lg text-gray-600 leading-relaxed font-medium">
-              Com tecnologia, experiência e uma equipe especializada, a <strong class="text-gray-900 font-bold">Aportamóvel</strong> oferece serviços que garantem mais segurança, funcionalidade, durabilidade e tranquilidade no dia a dia do seu condomínio.
+              Com tecnologia, experiência e uma equipe especializada, a <strong class="text-gray-900 font-bold">APORTASEG</strong> oferece serviços que garantem mais segurança, funcionalidade, durabilidade e tranquilidade no dia a dia do seu condomínio.
             </p>
           </div>
 

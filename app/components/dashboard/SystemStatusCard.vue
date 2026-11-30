@@ -55,7 +55,7 @@ const roleLabel: Record<string, string> = {
 
       <div class="p-3 rounded-lg bg-slate-50 border border-slate-100 flex flex-col gap-1">
         <span class="text-[10px] font-bold uppercase tracking-wider text-slate-400">Perfil</span>
-        <span class="font-bold text-[#09357a]">
+        <span class="font-bold text-[#0a2d61]">
           {{ role ? (roleLabel[role] ?? role) : 'Carregando…' }}
         </span>
       </div>

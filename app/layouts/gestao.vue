@@ -10,7 +10,7 @@ useAdminState()
 <template>
   <div class="min-h-screen bg-slate-50 text-slate-900 flex flex-col font-sans antialiased">
     <!-- Linha de acento de marca no topo de toda a aplicação -->
-    <div class="h-1 w-full bg-gradient-to-r from-[#09357a] via-[#09357a] to-[#b91c1c] z-50 shrink-0" />
+    <div class="h-1 w-full bg-gradient-to-r from-[#0b7a1f] via-[#f6c20a] to-[#0a2d61] z-50 shrink-0" />
 
     <div class="flex-1 flex overflow-hidden">
       <!-- Sidebar Desktop -->

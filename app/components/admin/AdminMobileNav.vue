@@ -78,15 +78,15 @@ onUnmounted(() => {
         <div class="h-16 px-4 flex items-center justify-between border-b border-slate-100">
           <div class="flex items-center gap-2.5">
             <img
-              src="/images/logo.png"
-              alt="A Portamóvel"
+              src="/images/logo.webp"
+              alt="APORTASEG"
               class="h-8 w-auto object-contain"
               width="32"
               height="32"
             />
             <div class="flex flex-col leading-none">
-              <span class="text-sm font-extrabold text-[#09357a]">A Portamóvel</span>
-              <span class="text-[10px] font-bold text-[#b91c1c] tracking-wider uppercase mt-0.5">
+              <span class="text-sm font-black font-display text-[#0a2d61]">APORTASEG</span>
+              <span class="text-[10px] font-bold text-[#0b7a1f] tracking-wider uppercase mt-0.5">
                 Painel Admin
               </span>
             </div>
@@ -94,7 +94,7 @@ onUnmounted(() => {
 
           <button
             type="button"
-            class="h-8 w-8 rounded-lg text-slate-500 hover:bg-slate-100 flex items-center justify-center transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#09357a]"
+            class="h-8 w-8 rounded-lg text-slate-500 hover:bg-slate-100 flex items-center justify-center transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0a2d61]"
             aria-label="Fechar menu"
             @click="closeMobileNav"
           >
@@ -117,7 +117,7 @@ onUnmounted(() => {
             href="/"
             target="_blank"
             rel="noopener noreferrer"
-            class="flex items-center gap-3 px-3 py-2.5 rounded-xl text-xs font-semibold text-slate-600 hover:bg-slate-100 hover:text-[#09357a] transition-all cursor-pointer"
+            class="flex items-center gap-3 px-3 py-2.5 rounded-xl text-xs font-semibold text-slate-600 hover:bg-slate-100 hover:text-[#0a2d61] transition-all cursor-pointer"
             @click="closeMobileNav"
           >
             <ExternalLink class="h-4 w-4 text-slate-500 pointer-events-none" aria-hidden="true" />
@@ -141,7 +141,7 @@ onUnmounted(() => {
 
           <button
             type="button"
-            class="flex items-center gap-1 text-xs font-bold text-[#b91c1c] hover:bg-red-50 border border-red-200 px-3 py-1.5 rounded-lg transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#b91c1c]"
+            class="flex items-center gap-1 text-xs font-bold text-[#0b7a1f] hover:bg-green-50 border border-green-200 px-3 py-1.5 rounded-lg transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0b7a1f]"
             :disabled="isLoggingOut"
             @click="handleLogout"
           >

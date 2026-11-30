@@ -49,7 +49,7 @@ import EmergencyModal from '~/components/EmergencyModal.vue'
 import QuoteModal from '~/components/QuoteModal.vue'
 
 useHead({
-  title: 'A Portamóvel - Manutenção de Portões, Serralheria & Segurança para Condomínios',
+  title: 'APORTASEG - Manutenção de Portões, Serralheria & Segurança para Condomínios',
   meta: [
     {
       name: 'description',

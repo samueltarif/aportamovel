@@ -53,7 +53,7 @@ export async function getPublicHeroSlidesList(): Promise<PublicHeroSlide[]> {
     return {
       id: row.id,
       imageUrl: getR2PublicUrl(media?.storage_key),
-      altText: media?.alt_text || effectiveTitle || 'Foto do serviço A Portamóvel',
+      altText: media?.alt_text || effectiveTitle || 'Foto do serviço APORTASEG',
       title: effectiveTitle,
       sortOrder: row.sort_order,
     }

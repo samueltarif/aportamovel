@@ -22,7 +22,7 @@ defineProps<{
 
       <!-- Badges Superiores -->
       <div class="absolute top-3 left-3 flex items-center gap-1.5 flex-wrap pointer-events-none">
-        <span class="px-2.5 py-1 rounded-md bg-[#09357a]/90 backdrop-blur-xs text-white text-[11px] font-bold uppercase tracking-wider shadow-xs">
+        <span class="px-2.5 py-1 rounded-md bg-[#0a2d61]/90 backdrop-blur-xs text-white text-[11px] font-bold uppercase tracking-wider shadow-xs">
           {{ publication.service_name }}
         </span>
 
@@ -53,7 +53,7 @@ defineProps<{
     <!-- Conteúdo do Card -->
     <div class="p-5 flex flex-col justify-between flex-1 space-y-3">
       <div>
-        <h4 class="text-base font-bold text-[#09357a] group-hover:text-[#b91c1c] transition-colors leading-snug line-clamp-2">
+        <h4 class="text-base font-bold text-[#0a2d61] group-hover:text-[#0b7a1f] transition-colors leading-snug line-clamp-2">
           {{ publication.title }}
         </h4>
 
@@ -66,7 +66,7 @@ defineProps<{
       <div class="pt-3 border-t border-slate-100">
         <NuxtLink
           :to="`/servicos/${publication.service_slug}/trabalhos/${publication.slug}`"
-          class="w-full inline-flex items-center justify-between px-4 py-2.5 rounded-xl bg-slate-50 hover:bg-blue-50 text-[#09357a] group-hover:text-[#b91c1c] font-bold text-xs uppercase tracking-wider transition-colors min-h-[44px]"
+          class="w-full inline-flex items-center justify-between px-4 py-2.5 rounded-xl bg-slate-50 hover:bg-blue-50 text-[#0a2d61] group-hover:text-[#0b7a1f] font-bold text-xs uppercase tracking-wider transition-colors min-h-[44px]"
         >
           <span>Ver Detalhes do Projeto</span>
           <svg class="w-4 h-4 fill-current transform group-hover:translate-x-1 transition-transform" viewBox="0 0 24 24">

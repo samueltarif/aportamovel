@@ -11,36 +11,36 @@ const { trackWhatsAppClick } = useAnalytics()
         <!-- Col 1: Brand & Address -->
         <div class="space-y-4">
           <NuxtLink to="/" class="flex items-center space-x-3 group inline-flex">
-            <img src="/images/logo.png" alt="A Portamóvel Serralheria" class="h-10 w-auto object-contain transition-transform group-hover:scale-105" />
+            <img src="/images/logo.webp" alt="APORTASEG" class="h-10 w-auto object-contain transition-transform group-hover:scale-105" />
             <div class="flex flex-col justify-center items-center leading-none">
-              <span class="text-xl font-extrabold text-[#09357a]">
-                A Portamóvel
+              <span class="text-xl font-black font-display text-[#0a2d61]">
+                APORTASEG
               </span>
-              <div class="flex items-center justify-center space-x-1.5 mt-1 text-[#b91c1c]">
-                <span class="w-3 h-[2px] bg-[#b91c1c] rounded-full inline-block" />
+              <div class="flex items-center justify-center space-x-1.5 mt-1 text-[#0b7a1f]">
+                <span class="w-3 h-[2px] bg-[#f6c20a] rounded-full inline-block" />
                 <span class="text-xs font-extrabold tracking-widest uppercase">
-                  Serralheria
+                  Portões Automáticos
                 </span>
-                <span class="w-3 h-[2px] bg-[#b91c1c] rounded-full inline-block" />
+                <span class="w-3 h-[2px] bg-[#f6c20a] rounded-full inline-block" />
               </div>
             </div>
           </NuxtLink>
           <p class="text-xs text-gray-600 leading-relaxed">
-            © 1986-2026 A Portamóvel Serralheria.<br />
+            © 1986-2026 APORTASEG.<br />
             Rua Manoel Ramos, 26 - Freguesia do Ó.
           </p>
         </div>
 
         <!-- Col 2: Useful Links -->
         <div class="space-y-3">
-          <h4 class="text-sm font-bold text-[#09357a] uppercase tracking-wider">
+          <h4 class="text-sm font-bold text-[#0a2d61] uppercase tracking-wider">
             Links Úteis
           </h4>
           <ul class="space-y-1 text-sm font-medium text-gray-600">
-            <li><NuxtLink to="/servicos" class="flex items-center hover:text-[#09357a] transition-colors min-h-[40px]">Serviços</NuxtLink></li>
-            <li><NuxtLink to="/sobre-nos" class="flex items-center hover:text-[#09357a] transition-colors min-h-[40px]">Sobre Nós</NuxtLink></li>
-            <li><NuxtLink to="/contato" class="flex items-center hover:text-[#09357a] transition-colors min-h-[40px]">Contato</NuxtLink></li>
-            <li class="pt-1 font-bold text-[#09357a] flex items-center space-x-1 min-h-[40px]">
+            <li><NuxtLink to="/servicos" class="flex items-center hover:text-[#0a2d61] transition-colors min-h-[40px]">Serviços</NuxtLink></li>
+            <li><NuxtLink to="/sobre-nos" class="flex items-center hover:text-[#0a2d61] transition-colors min-h-[40px]">Sobre Nós</NuxtLink></li>
+            <li><NuxtLink to="/contato" class="flex items-center hover:text-[#0a2d61] transition-colors min-h-[40px]">Contato</NuxtLink></li>
+            <li class="pt-1 font-bold text-[#0a2d61] flex items-center space-x-1 min-h-[40px]">
               <span>🛡️ Selo Desde 1986</span>
             </li>
           </ul>
@@ -48,12 +48,12 @@ const { trackWhatsAppClick } = useAnalytics()
 
         <!-- Col 3: Direct Contact -->
         <div class="space-y-3">
-          <h4 class="text-sm font-bold text-[#09357a] uppercase tracking-wider">
+          <h4 class="text-sm font-bold text-[#0a2d61] uppercase tracking-wider">
             Contato Direto
           </h4>
           <div class="space-y-2.5 text-sm font-medium text-gray-600">
             <div class="flex items-start space-x-2">
-              <svg class="w-4 h-4 text-[#09357a] flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <svg class="w-4 h-4 text-[#0a2d61] flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
               </svg>
               <span class="leading-snug">(11) 3991-0279 / 3991-0280</span>

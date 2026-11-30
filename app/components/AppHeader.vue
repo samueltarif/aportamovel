@@ -7,20 +7,20 @@
       <!-- Logo -->
       <NuxtLink to="/" class="flex items-center space-x-3 flex-shrink-0 group" @click="closeMobileMenu">
         <img
-          src="/images/logo.png"
-          alt="A Portamóvel Serralheria"
+          src="/images/logo.webp"
+          alt="APORTASEG"
           class="h-10 sm:h-12 w-auto object-contain transition-transform group-hover:scale-105"
         />
         <div class="flex flex-col justify-center items-center leading-none">
-          <span class="text-lg sm:text-2xl font-extrabold text-[#09357a] tracking-tight">
-            A Portamóvel
+          <span class="text-lg sm:text-2xl font-black font-display text-[#0a2d61] tracking-tight">
+            APORTASEG
           </span>
-          <div class="flex items-center justify-center space-x-1.5 mt-1 text-[#b91c1c]">
-            <span class="w-2.5 sm:w-3.5 h-[2px] bg-[#b91c1c] rounded-full inline-block" />
+          <div class="flex items-center justify-center space-x-1.5 mt-1 text-[#0b7a1f]">
+            <span class="w-2.5 sm:w-3.5 h-[2px] bg-[#f6c20a] rounded-full inline-block" />
             <span class="text-xs sm:text-sm font-extrabold tracking-widest uppercase">
-              Serralheria
+              Portões Automáticos
             </span>
-            <span class="w-2.5 sm:w-3.5 h-[2px] bg-[#b91c1c] rounded-full inline-block" />
+            <span class="w-2.5 sm:w-3.5 h-[2px] bg-[#f6c20a] rounded-full inline-block" />
           </div>
         </div>
       </NuxtLink>
@@ -29,23 +29,23 @@
       <nav class="hidden md:flex items-center space-x-8" aria-label="Navegação principal">
         <NuxtLink
           to="/"
-          class="text-sm font-medium text-gray-600 hover:text-[#09357a] transition-colors pb-1 border-b-2 border-transparent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#09357a] rounded"
-          active-class="!font-bold !text-[#09357a] !border-[#09357a]"
+          class="text-sm font-medium text-gray-600 hover:text-[#0a2d61] transition-colors pb-1 border-b-2 border-transparent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0a2d61] rounded"
+          active-class="!font-bold !text-[#0a2d61] !border-[#0a2d61]"
         >Home</NuxtLink>
         <NuxtLink
           to="/servicos"
-          class="text-sm font-medium text-gray-600 hover:text-[#09357a] transition-colors pb-1 border-b-2 border-transparent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#09357a] rounded"
-          active-class="!font-bold !text-[#09357a] !border-[#09357a]"
+          class="text-sm font-medium text-gray-600 hover:text-[#0a2d61] transition-colors pb-1 border-b-2 border-transparent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0a2d61] rounded"
+          active-class="!font-bold !text-[#0a2d61] !border-[#0a2d61]"
         >Serviços</NuxtLink>
         <NuxtLink
           to="/sobre-nos"
-          class="text-sm font-medium text-gray-600 hover:text-[#09357a] transition-colors pb-1 border-b-2 border-transparent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#09357a] rounded"
-          active-class="!font-bold !text-[#09357a] !border-[#09357a]"
+          class="text-sm font-medium text-gray-600 hover:text-[#0a2d61] transition-colors pb-1 border-b-2 border-transparent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0a2d61] rounded"
+          active-class="!font-bold !text-[#0a2d61] !border-[#0a2d61]"
         >Sobre Nós</NuxtLink>
         <NuxtLink
           to="/contato"
-          class="text-sm font-medium text-gray-600 hover:text-[#09357a] transition-colors pb-1 border-b-2 border-transparent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#09357a] rounded"
-          active-class="!font-bold !text-[#09357a] !border-[#09357a]"
+          class="text-sm font-medium text-gray-600 hover:text-[#0a2d61] transition-colors pb-1 border-b-2 border-transparent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0a2d61] rounded"
+          active-class="!font-bold !text-[#0a2d61] !border-[#0a2d61]"
         >Contato</NuxtLink>
       </nav>
 
@@ -76,7 +76,7 @@
 
         <!-- Hamburger Button (mobile only) -->
         <button
-          class="md:hidden flex items-center justify-center w-11 h-11 rounded-lg text-gray-700 hover:bg-gray-100 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#09357a]"
+          class="md:hidden flex items-center justify-center w-11 h-11 rounded-lg text-gray-700 hover:bg-gray-100 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0a2d61]"
           :aria-expanded="mobileMenuOpen"
           aria-label="Abrir menu de navegação"
           @click="toggleMobileMenu"
@@ -108,26 +108,26 @@
         <div class="px-4 py-4 space-y-1">
           <NuxtLink
             to="/"
-            class="flex items-center px-4 py-3 rounded-xl text-sm font-semibold text-gray-700 hover:bg-blue-50 hover:text-[#09357a] transition-colors min-h-[48px]"
-            active-class="!bg-blue-50 !text-[#09357a] !font-bold"
+            class="flex items-center px-4 py-3 rounded-xl text-sm font-semibold text-gray-700 hover:bg-blue-50 hover:text-[#0a2d61] transition-colors min-h-[48px]"
+            active-class="!bg-blue-50 !text-[#0a2d61] !font-bold"
             @click="closeMobileMenu"
           >Home</NuxtLink>
           <NuxtLink
             to="/servicos"
-            class="flex items-center px-4 py-3 rounded-xl text-sm font-semibold text-gray-700 hover:bg-blue-50 hover:text-[#09357a] transition-colors min-h-[48px]"
-            active-class="!bg-blue-50 !text-[#09357a] !font-bold"
+            class="flex items-center px-4 py-3 rounded-xl text-sm font-semibold text-gray-700 hover:bg-blue-50 hover:text-[#0a2d61] transition-colors min-h-[48px]"
+            active-class="!bg-blue-50 !text-[#0a2d61] !font-bold"
             @click="closeMobileMenu"
           >Serviços</NuxtLink>
           <NuxtLink
             to="/sobre-nos"
-            class="flex items-center px-4 py-3 rounded-xl text-sm font-semibold text-gray-700 hover:bg-blue-50 hover:text-[#09357a] transition-colors min-h-[48px]"
-            active-class="!bg-blue-50 !text-[#09357a] !font-bold"
+            class="flex items-center px-4 py-3 rounded-xl text-sm font-semibold text-gray-700 hover:bg-blue-50 hover:text-[#0a2d61] transition-colors min-h-[48px]"
+            active-class="!bg-blue-50 !text-[#0a2d61] !font-bold"
             @click="closeMobileMenu"
           >Sobre Nós</NuxtLink>
           <NuxtLink
             to="/contato"
-            class="flex items-center px-4 py-3 rounded-xl text-sm font-semibold text-gray-700 hover:bg-blue-50 hover:text-[#09357a] transition-colors min-h-[48px]"
-            active-class="!bg-blue-50 !text-[#09357a] !font-bold"
+            class="flex items-center px-4 py-3 rounded-xl text-sm font-semibold text-gray-700 hover:bg-blue-50 hover:text-[#0a2d61] transition-colors min-h-[48px]"
+            active-class="!bg-blue-50 !text-[#0a2d61] !font-bold"
             @click="closeMobileMenu"
           >Contato</NuxtLink>
 

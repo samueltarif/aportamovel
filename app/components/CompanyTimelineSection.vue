@@ -3,11 +3,11 @@
     <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
       <!-- Header -->
       <header class="mb-12 sm:mb-16">
-        <h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-[#09357a] tracking-tight">
+        <h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-[#0a2d61] tracking-tight">
           Nossa História
         </h2>
         <!-- Decorative line -->
-        <div class="w-14 h-1 bg-gradient-to-r from-[#09357a] to-[#b91c1c] rounded-full mt-3 mb-4" aria-hidden="true" />
+        <div class="w-14 h-1 bg-gradient-to-r from-[#0b7a1f] to-[#f6c20a] rounded-full mt-3 mb-4" aria-hidden="true" />
         <p class="text-sm sm:text-base text-slate-600 font-medium max-w-2xl">
           Uma trajetória construída com experiência, tecnologia e compromisso.
         </p>
@@ -17,7 +17,7 @@
       <div ref="sectionRef" class="relative ml-1 sm:ml-4 md:ml-6">
         <!-- Fine Vertical Line -->
         <div
-          class="absolute left-[7px] top-2.5 bottom-2.5 w-[1.5px] bg-[#09357a]/20"
+          class="absolute left-[7px] top-2.5 bottom-2.5 w-[1.5px] bg-[#0a2d61]/20"
           aria-hidden="true"
         />
 
@@ -36,8 +36,8 @@
               class="absolute left-[2px] top-1.5 w-3 h-3 rounded-full transition-all duration-300 group-hover:scale-125 z-10"
               :class="[
                 index === 0
-                  ? 'bg-[#09357a] ring-4 ring-blue-50 group-hover:ring-blue-100'
-                  : 'bg-[#b91c1c] ring-4 ring-red-50 group-hover:ring-red-100'
+                  ? 'bg-[#0a2d61] ring-4 ring-blue-50 group-hover:ring-blue-100'
+                  : 'bg-[#0b7a1f] ring-4 ring-green-50 group-hover:ring-green-100'
               ]"
               aria-hidden="true"
             />
@@ -46,7 +46,7 @@
             <div class="space-y-1.5 sm:space-y-2">
               <time
                 :datetime="item.year"
-                class="block text-xl sm:text-2xl font-extrabold text-[#b91c1c] tracking-tight leading-none transition-colors duration-300 group-hover:text-[#991b1b]"
+                class="block text-xl sm:text-2xl font-extrabold text-[#0b7a1f] tracking-tight leading-none transition-colors duration-300 group-hover:text-[#076a10]"
               >
                 {{ item.year }}
               </time>
@@ -84,7 +84,7 @@ const timeline: TimelineItem[] = [
   },
   {
     year: '2016',
-    description: 'Consolidação da marca Aportamovel como referência em manutenção de portões e segurança para condomínios.'
+    description: 'Consolidação da marca APORTASEG como referência em manutenção de portões e segurança para condomínios.'
   },
   {
     year: '2026',

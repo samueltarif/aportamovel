@@ -17,7 +17,7 @@ export function buildCommercialWhatsAppUrl(options: WhatsAppMessageOptions): str
   const sanitizedPhone = COMMERCIAL_WHATSAPP_PHONE.replace(/\D/g, '')
 
   const lines: string[] = [
-    '*Solicitação de Orçamento via Site — A Portamóvel*',
+    '*Solicitação de Orçamento via Site — APORTASEG*',
     '',
     `*Nome:* ${options.name.trim()}`,
     `*Condomínio / Empresa:* ${options.companyOrCondominium?.trim() || 'Não informado'}`,

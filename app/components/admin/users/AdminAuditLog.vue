@@ -62,7 +62,7 @@ const formatDate = (isoStr: string) => {
           <!-- Header -->
           <div class="px-6 py-4 bg-slate-50/80 border-b border-slate-100 flex items-center justify-between">
             <div class="flex items-center gap-2.5">
-              <div class="h-8 w-8 rounded-lg bg-[#09357a]/10 flex items-center justify-center text-[#09357a]">
+              <div class="h-8 w-8 rounded-lg bg-[#0a2d61]/10 flex items-center justify-center text-[#0a2d61]">
                 <Activity class="h-4 w-4" />
               </div>
               <div>
@@ -78,7 +78,7 @@ const formatDate = (isoStr: string) => {
           <!-- Body -->
           <div class="flex-1 overflow-y-auto p-6">
             <div v-if="loading" class="py-12 flex flex-col items-center justify-center gap-2 text-slate-400">
-              <Loader2 class="h-6 w-6 animate-spin text-[#09357a]" />
+              <Loader2 class="h-6 w-6 animate-spin text-[#0a2d61]" />
               <span class="text-xs font-semibold">Carregando logs de auditoria…</span>
             </div>
 

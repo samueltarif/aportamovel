@@ -4,7 +4,7 @@
       <!-- Top Header Row -->
       <div class="flex items-start justify-between mb-4 sm:mb-5 gap-2">
         <!-- Icon Badge -->
-        <div class="w-11 h-11 sm:w-12 sm:h-12 rounded-xl bg-blue-50 border border-blue-100 text-[#09357a] flex items-center justify-center shadow-xs flex-shrink-0">
+        <div class="w-11 h-11 sm:w-12 sm:h-12 rounded-xl bg-blue-50 border border-blue-100 text-[#0a2d61] flex items-center justify-center shadow-xs flex-shrink-0">
           <slot name="icon">
             <svg class="w-5 h-5 sm:w-6 sm:h-6 fill-current" viewBox="0 0 24 24">
               <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2z"/>
@@ -22,7 +22,7 @@
       </div>
 
       <!-- Title -->
-      <h3 class="text-lg sm:text-xl lg:text-2xl font-bold text-[#09357a] mb-2 sm:mb-3">
+      <h3 class="text-lg sm:text-xl lg:text-2xl font-bold text-[#0a2d61] mb-2 sm:mb-3">
         {{ title }}
       </h3>
 
@@ -38,7 +38,7 @@
           :key="index"
           class="flex items-start space-x-3 text-sm text-gray-700 font-medium min-w-0"
         >
-          <span class="w-5 h-5 rounded-full bg-blue-100/80 text-[#09357a] flex items-center justify-center flex-shrink-0 text-xs font-bold mt-0.5">
+          <span class="w-5 h-5 rounded-full bg-blue-100/80 text-[#0a2d61] flex items-center justify-center flex-shrink-0 text-xs font-bold mt-0.5">
             ✓
           </span>
           <span class="min-w-0 break-words">{{ item }}</span>
@@ -52,8 +52,8 @@
       :class="[
         'w-full py-3 sm:py-3.5 px-4 rounded-xl text-xs sm:text-sm font-bold tracking-wider uppercase flex items-center justify-center space-x-2 transition-all active:scale-[0.98] min-h-[48px]',
         isPrimaryAction
-          ? 'bg-[#09357a] text-white hover:bg-[#07285c] shadow-md'
-          : 'border-2 border-[#09357a] text-[#09357a] hover:bg-blue-50'
+          ? 'bg-[#0a2d61] text-white hover:bg-[#071f45] shadow-md'
+          : 'border-2 border-[#0a2d61] text-[#0a2d61] hover:bg-blue-50'
       ]"
     >
       <svg class="w-4 h-4 fill-current flex-shrink-0" viewBox="0 0 24 24">

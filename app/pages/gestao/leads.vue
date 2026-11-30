@@ -13,7 +13,7 @@ definePageMeta({
 })
 
 useHead({
-  title: 'Gestão de Leads - A Portamóvel',
+  title: 'Gestão de Leads - APORTASEG',
 })
 
 const { adminData } = useAdminState()
@@ -143,7 +143,7 @@ const statusTabs = computed(() => {
         v-for="tab in statusTabs"
         :key="tab.id"
         class="px-3 py-1.5 rounded-lg text-xs font-semibold whitespace-nowrap transition-colors flex items-center gap-1.5 cursor-pointer"
-        :class="activeStatus === tab.id ? 'bg-[#09357a] text-white shadow-xs' : 'bg-white text-gray-600 hover:bg-gray-100 border border-gray-200'"
+        :class="activeStatus === tab.id ? 'bg-[#0a2d61] text-white shadow-xs' : 'bg-white text-gray-600 hover:bg-gray-100 border border-gray-200'"
         @click="handleStatusTab(tab.id)"
       >
         <span>{{ tab.label }}</span>

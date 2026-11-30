@@ -62,15 +62,15 @@ watch(
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <!-- Cabeçalho da Seção -->
       <div class="text-left sm:text-center max-w-3xl mx-auto mb-8 sm:mb-10">
-        <span class="inline-block bg-blue-50 text-[#09357a] text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full mb-2.5 border border-blue-100">
+        <span class="inline-block bg-blue-50 text-[#0a2d61] text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full mb-2.5 border border-blue-100">
           Portfólio &amp; Casos Reais
         </span>
-        <h2 class="text-2xl sm:text-3xl md:text-4xl font-extrabold text-[#09357a] tracking-tight">
+        <h2 class="text-2xl sm:text-3xl md:text-4xl font-extrabold text-[#0a2d61] tracking-tight">
           Trabalhos Realizados
         </h2>
-        <div class="w-16 h-1 bg-gradient-to-r from-[#09357a] to-[#b91c1c] rounded-full mx-0 sm:mx-auto mt-2.5 mb-3" />
+        <div class="w-16 h-1 bg-gradient-to-r from-[#0b7a1f] to-[#f6c20a] rounded-full mx-0 sm:mx-auto mt-2.5 mb-3" />
         <p class="text-sm sm:text-base text-gray-600 font-medium leading-relaxed">
-          Veja exemplos reais de manutenções, reformas estruturais e soluções executadas pela equipe A Portamóvel.
+          Veja exemplos reais de manutenções, reformas estruturais e soluções executadas pela equipe APORTASEG.
         </p>
       </div>
 
@@ -83,7 +83,7 @@ watch(
           :class="[
             'px-4 py-2.5 rounded-xl font-bold text-xs sm:text-sm whitespace-nowrap transition-all flex items-center space-x-1.5 border min-h-[44px] shrink-0 snap-start',
             currentServiceSlug === filter.slug
-              ? 'bg-[#09357a] text-white border-[#09357a] shadow-md scale-102'
+              ? 'bg-[#0a2d61] text-white border-[#0a2d61] shadow-md scale-102'
               : 'bg-white text-slate-700 border-slate-200 hover:bg-slate-50'
           ]"
           @click="selectCategory(filter.slug)"
@@ -94,7 +94,7 @@ watch(
 
       <!-- Estado de Carregamento Inicial -->
       <div v-if="loading" class="py-16 text-center">
-        <div class="inline-block w-8 h-8 border-4 border-[#09357a] border-t-transparent rounded-full animate-spin" />
+        <div class="inline-block w-8 h-8 border-4 border-[#0a2d61] border-t-transparent rounded-full animate-spin" />
         <p class="mt-3 text-sm text-slate-600 font-medium">Carregando trabalhos realizados...</p>
       </div>
 
@@ -121,7 +121,7 @@ watch(
         <button
           type="button"
           :disabled="loadingMore"
-          class="inline-flex items-center space-x-2 px-6 py-3 rounded-xl bg-white hover:bg-slate-50 text-[#09357a] font-bold text-sm border border-slate-300 shadow-sm transition-all hover:scale-105 active:scale-95 disabled:opacity-50 min-h-[44px]"
+          class="inline-flex items-center space-x-2 px-6 py-3 rounded-xl bg-white hover:bg-slate-50 text-[#0a2d61] font-bold text-sm border border-slate-300 shadow-sm transition-all hover:scale-105 active:scale-95 disabled:opacity-50 min-h-[44px]"
           @click="loadMore"
         >
           <span v-if="loadingMore">Carregando...</span>

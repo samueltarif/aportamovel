@@ -51,7 +51,7 @@ const formatDate = (isoStr?: string | null) => {
           <div class="flex-1 overflow-y-auto p-6 space-y-6">
             <!-- Header do Usuário -->
             <div class="flex items-center gap-4 p-4 rounded-2xl bg-slate-50 border border-slate-200/80">
-              <div class="h-12 w-12 rounded-full bg-[#09357a]/10 border border-[#09357a]/20 flex items-center justify-center text-[#09357a] font-bold text-base shrink-0">
+              <div class="h-12 w-12 rounded-full bg-[#0a2d61]/10 border border-[#0a2d61]/20 flex items-center justify-center text-[#0a2d61] font-bold text-base shrink-0">
                 {{ user.email.slice(0, 2).toUpperCase() }}
               </div>
               <div class="flex flex-col min-w-0">

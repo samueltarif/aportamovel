@@ -1,5 +1,5 @@
 <template>
-  <section id="sobre" class="py-16 md:py-24 bg-[#09357a] text-white relative overflow-hidden">
+  <section id="sobre" class="py-16 md:py-24 bg-[#0a2d61] text-white relative overflow-hidden">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
         <!-- Coluna de Informações e Diferenciais -->
@@ -58,12 +58,12 @@
           <div class="relative rounded-3xl overflow-hidden shadow-2xl border-4 border-white/20 group">
             <img
               src="/images/real_fleet.jpg"
-              alt="A Portamóvel Instalações, Sede Operacional e Frota Própria"
+              alt="APORTASEG Instalações, Sede Operacional e Frota Própria"
               loading="lazy"
               class="w-full h-72 sm:h-96 object-cover object-center group-hover:scale-103 transition-transform duration-700"
             />
             <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-black/20 p-6 flex flex-col justify-end">
-              <span class="inline-block px-3 py-1 rounded-full bg-[#b91c1c] text-[10px] font-black uppercase tracking-wider text-white shadow-sm w-fit">
+              <span class="inline-block px-3 py-1 rounded-full bg-[#0b7a1f] text-[10px] font-black uppercase tracking-wider text-white shadow-sm w-fit">
                 Base Operacional
               </span>
               <p class="text-white font-extrabold text-base sm:text-lg mt-1 drop-shadow-sm">

@@ -133,7 +133,7 @@ onUnmounted(() => {
     tabindex="0"
     role="region"
     aria-roledescription="carrossel"
-    aria-label="Carrossel de Fotos dos Serviços da A Portamóvel"
+    aria-label="Carrossel de Fotos dos Serviços da APORTASEG"
     @mouseenter="isHovered = true"
     @mouseleave="isHovered = false"
     @keydown="handleKeyDown"

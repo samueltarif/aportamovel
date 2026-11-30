@@ -3,14 +3,14 @@
     <div class="max-w-[1600px] mx-auto px-4 sm:px-6 lg:px-8">
       <!-- Section Header -->
       <div class="text-center max-w-3xl mx-auto mb-10 sm:mb-14">
-        <div class="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-blue-50 border border-blue-100 text-[#09357a] text-xs font-bold uppercase tracking-wider mb-3">
-          <img src="/images/logo.png" alt="A Portamóvel" class="w-4 h-4 object-contain" />
+        <div class="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-blue-50 border border-blue-100 text-[#0a2d61] text-xs font-bold uppercase tracking-wider mb-3">
+          <img src="/images/logo.webp" alt="APORTASEG" class="w-4 h-4 object-contain" />
           <span>Especialistas em Condomínios</span>
         </div>
-        <h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-[#09357a] tracking-tight">
+        <h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-[#0a2d61] tracking-tight">
           Nossos Serviços
         </h2>
-        <div class="w-16 h-1 bg-gradient-to-r from-[#09357a] to-[#b91c1c] rounded-full mx-auto mt-3 mb-4" aria-hidden="true" />
+        <div class="w-16 h-1 bg-gradient-to-r from-[#0b7a1f] to-[#f6c20a] rounded-full mx-auto mt-3 mb-4" aria-hidden="true" />
         <p class="text-sm sm:text-base text-gray-600 font-medium">
           Soluções completas com alta qualidade técnica, suporte ágil e atendimento emergencial.
         </p>
@@ -38,7 +38,7 @@
 
           <!-- Circular Floating Icon -->
           <div class="relative z-10 -mt-6 sm:-mt-6 mx-auto">
-            <div class="w-12 h-12 rounded-full bg-[#09357a] text-white flex items-center justify-center border-2 border-white shadow-md group-hover:scale-110 group-hover:bg-[#b91c1c] transition-all duration-300">
+            <div class="w-12 h-12 rounded-full bg-[#0a2d61] text-white flex items-center justify-center border-2 border-white shadow-md group-hover:scale-110 group-hover:bg-[#0b7a1f] transition-all duration-300">
               <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24" aria-hidden="true">
                 <path :d="service.iconSvg" />
               </svg>
@@ -48,12 +48,12 @@
           <!-- Card Content -->
           <div class="p-5 sm:p-6 text-center flex flex-col justify-between flex-1 space-y-3">
             <!-- Title -->
-            <h3 class="text-xs sm:text-sm lg:text-base font-extrabold text-[#09357a] group-hover:text-[#b91c1c] transition-colors duration-300 uppercase tracking-tight leading-snug">
+            <h3 class="text-xs sm:text-sm lg:text-base font-extrabold text-[#0a2d61] group-hover:text-[#0b7a1f] transition-colors duration-300 uppercase tracking-tight leading-snug">
               {{ service.title }}
             </h3>
 
             <!-- Small Red Accent Line -->
-            <div class="w-10 h-0.5 bg-[#b91c1c] mx-auto" aria-hidden="true" />
+            <div class="w-10 h-0.5 bg-[#f6c20a] mx-auto" aria-hidden="true" />
 
             <!-- Description (if non-empty) -->
             <p v-if="service.description" class="text-xs sm:text-sm text-slate-600 font-medium leading-relaxed">
@@ -64,7 +64,7 @@
             <div class="pt-2">
               <button
                 type="button"
-                class="inline-flex items-center text-xs font-bold text-[#09357a] group-hover:text-[#b91c1c] transition-colors space-x-1"
+                class="inline-flex items-center text-xs font-bold text-[#0a2d61] group-hover:text-[#0b7a1f] transition-colors space-x-1"
                 aria-label="Solicitar Orçamento"
               >
                 <span>Solicitar Orçamento</span>
@@ -97,7 +97,7 @@ const services: ServiceItem[] = [
     title: 'MANUTENÇÃO DE PORTÕES DE GARAGEM E PEDESTRES',
     description: 'Preventiva e corretiva',
     image: '/images/services/manutencao-portoes.webp',
-    alt: 'Técnicos da A Portamóvel realizando manutenção de portão automático de garagem com veículo de apoio',
+    alt: 'Técnicos da APORTASEG realizando manutenção de portão automático de garagem com veículo de apoio',
     iconSvg: 'M19 13H5v-2h14v2zM12 4L4 8v2h16V8l-8-4zM4 19h16v-4H4v4z',
     slug: 'manutencao-portoes',
   },

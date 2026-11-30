@@ -9,7 +9,7 @@ const STATIC_FALLBACK_SERVICES: PublicServiceItem[] = [
     short_description: 'Preventiva e corretiva',
     description: 'Manutenção preventiva e corretiva em portões de garagem e pedestres de todos os modelos e marcas, garantindo o perfeito funcionamento, segurança e conforto dos usuários.',
     card_image_url: '/images/services/manutencao-portoes.webp',
-    card_image_alt: 'Técnicos da A Portamóvel realizando manutenção de portão automático de garagem com veículo de apoio',
+    card_image_alt: 'Técnicos da APORTASEG realizando manutenção de portão automático de garagem com veículo de apoio',
     icon_key: 'gate',
     accent_variant: 'blue',
     display_order: 1,

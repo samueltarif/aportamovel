@@ -6,7 +6,7 @@ definePageMeta({
 })
 
 useHead({
-  title: 'Aceitar Convite Administrativo | A Portamóvel',
+  title: 'Aceitar Convite Administrativo | APORTASEG',
 })
 
 const route = useRoute()
@@ -77,8 +77,8 @@ const handleSubmit = async () => {
 <template>
   <div class="min-h-screen bg-slate-100 flex flex-col justify-center py-12 sm:px-6 lg:px-8 font-sans antialiased">
     <div class="sm:mx-auto sm:w-full sm:max-w-md text-center">
-      <img src="/images/logo.png" alt="A Portamóvel" class="mx-auto h-12 w-auto object-contain" width="48" height="48" />
-      <h1 class="mt-4 text-2xl font-extrabold text-[#09357a] tracking-tight">A Portamóvel</h1>
+      <img src="/images/logo.webp" alt="APORTASEG" class="mx-auto h-12 w-auto object-contain" width="48" height="48" />
+      <h1 class="mt-4 text-2xl font-black font-display text-[#0a2d61] tracking-tight">APORTASEG</h1>
       <p class="text-xs text-slate-500 font-bold uppercase tracking-wider mt-1">Acesso Administrativo</p>
     </div>
 
@@ -91,7 +91,7 @@ const handleSubmit = async () => {
           </div>
           <h2 class="text-base font-bold text-slate-900">Link de convite inválido ou expirado</h2>
           <p class="text-xs text-slate-500">O link utilizado já foi consumido ou perdeu a validade. Solicite um novo convite ao administrador.</p>
-          <NuxtLink to="/gestao/login" class="inline-flex items-center justify-center gap-1.5 w-full py-2.5 px-4 rounded-xl bg-[#09357a] text-white text-xs font-bold hover:bg-[#072a61] transition-colors">
+          <NuxtLink to="/gestao/login" class="inline-flex items-center justify-center gap-1.5 w-full py-2.5 px-4 rounded-xl bg-[#0a2d61] text-white text-xs font-bold hover:bg-[#071f45] transition-colors">
             Ir para a página de login
           </NuxtLink>
         </div>
@@ -103,7 +103,7 @@ const handleSubmit = async () => {
           </div>
           <h2 class="text-base font-bold text-slate-900">Sucesso!</h2>
           <p class="text-xs text-slate-600 font-medium">{{ successMessage }}</p>
-          <div class="flex justify-center"><Loader2 class="h-5 w-5 animate-spin text-[#09357a]" /></div>
+          <div class="flex justify-center"><Loader2 class="h-5 w-5 animate-spin text-[#0a2d61]" /></div>
         </div>
 
         <!-- Formulário Normal -->
@@ -136,7 +136,7 @@ const handleSubmit = async () => {
                   required
                   minlength="8"
                   placeholder="Mínimo 8 caracteres"
-                  class="w-full h-10 px-3 pr-9 rounded-lg border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-[#09357a]"
+                  class="w-full h-10 px-3 pr-9 rounded-lg border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-[#0a2d61]"
                   :disabled="loading"
                 />
                 <Lock class="absolute right-3 top-1/2 -translate-y-1/2 h-4 w-4 text-slate-400" />
@@ -155,7 +155,7 @@ const handleSubmit = async () => {
                   required
                   minlength="8"
                   placeholder="Repita sua senha"
-                  class="w-full h-10 px-3 pr-9 rounded-lg border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-[#09357a]"
+                  class="w-full h-10 px-3 pr-9 rounded-lg border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-[#0a2d61]"
                   :disabled="loading"
                 />
                 <Lock class="absolute right-3 top-1/2 -translate-y-1/2 h-4 w-4 text-slate-400" />
@@ -165,13 +165,13 @@ const handleSubmit = async () => {
 
           <!-- Confirmação para Usuário Preexistente -->
           <div v-else class="p-4 rounded-xl bg-slate-50 border border-slate-200 text-center space-y-2">
-            <ShieldCheck class="h-8 w-8 text-[#09357a] mx-auto" />
+            <ShieldCheck class="h-8 w-8 text-[#0a2d61] mx-auto" />
             <p class="text-xs text-slate-700 font-medium">Sua senha existente permanecerá a mesma.</p>
           </div>
 
           <button
             type="submit"
-            class="w-full flex items-center justify-center gap-2 py-2.5 px-4 rounded-xl bg-[#09357a] text-white text-xs font-bold hover:bg-[#072a61] transition-colors shadow-xs disabled:opacity-50"
+            class="w-full flex items-center justify-center gap-2 py-2.5 px-4 rounded-xl bg-[#0a2d61] text-white text-xs font-bold hover:bg-[#071f45] transition-colors shadow-xs disabled:opacity-50"
             :disabled="loading"
           >
             <Loader2 v-if="loading" class="h-4 w-4 animate-spin" />

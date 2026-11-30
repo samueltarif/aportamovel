@@ -71,11 +71,11 @@ const lastUpdated = computed(() => {
     <div class="relative z-20 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
       <div>
         <h1 class="text-xl sm:text-2xl font-semibold text-slate-900 tracking-tight">
-          {{ greeting }}, <span class="text-[#09357a]">{{ adminData?.email?.split('@')[0] || 'Administrador' }}</span>
+          {{ greeting }}, <span class="text-[#0a2d61]">{{ adminData?.email?.split('@')[0] || 'Administrador' }}</span>
         </h1>
         <p class="mt-1 flex flex-wrap items-center gap-2 text-xs text-slate-500">
           <span class="relative flex h-1.5 w-1.5"><span class="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-400 opacity-60" /><span class="relative inline-flex h-1.5 w-1.5 rounded-full bg-emerald-500" /></span>
-          Indicadores de produção da A Portamóvel
+          Indicadores de produção da APORTASEG
           <span v-if="periodLabel" class="font-semibold text-slate-600">· {{ periodLabel }}</span>
         </p>
       </div>

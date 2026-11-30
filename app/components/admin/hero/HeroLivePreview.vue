@@ -34,7 +34,7 @@ function prev() {
   <div class="bg-white rounded-2xl border border-slate-200 p-4 sm:p-5 shadow-xs space-y-3">
     <div class="flex items-center justify-between">
       <div class="flex items-center gap-2">
-        <Eye class="w-4 h-4 text-[#09357a]" />
+        <Eye class="w-4 h-4 text-[#0a2d61]" />
         <h3 class="font-bold text-xs uppercase tracking-wider text-slate-700">Prévia do Carrossel Ativo</h3>
       </div>
       <span v-if="activeSlides.length > 0" class="text-[11px] font-semibold text-slate-500">

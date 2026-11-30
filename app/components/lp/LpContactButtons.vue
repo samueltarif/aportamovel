@@ -56,7 +56,7 @@ const btnBase = computed(() =>
   <div :class="wrapperClass">
     <a
       :href="`tel:${contact.phoneTel}`"
-      :class="[btnBase, 'bg-[#b91c1c] hover:bg-[#991b1b] text-white']"
+      :class="[btnBase, 'bg-[#0a2d61] hover:bg-[#071f45] text-white']"
       :aria-label="`Ligar agora: ${contact.phoneDisplay}`"
       @click="onCall"
     >

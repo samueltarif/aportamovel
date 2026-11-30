@@ -29,7 +29,7 @@ const config = useRuntimeConfig().public as Record<string, string | undefined>
 
 // SEO: página de campanha — não indexar para não concorrer com a home
 useHead({
-  title: 'Conserto de Portão de Condomínio em até 6 Horas | A Portamóvel',
+  title: 'Conserto de Portão de Condomínio em até 6 Horas | APORTASEG',
   meta: [
     {
       name: 'description',
@@ -166,13 +166,13 @@ const faqs = [
   <div class="min-h-screen bg-white font-sans text-gray-900 antialiased pb-20 sm:pb-0">
     <!-- Header enxuto: sem menu para não tirar o visitante da página -->
     <header class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-slate-200">
-      <div class="h-1 w-full bg-gradient-to-r from-[#09357a] via-[#09357a] to-[#b91c1c]" />
+      <div class="h-1 w-full bg-gradient-to-r from-[#0b7a1f] via-[#f6c20a] to-[#0a2d61]" />
       <div class="max-w-6xl mx-auto px-4 sm:px-6 py-2.5 flex items-center justify-between gap-3">
-        <NuxtLink to="/" class="flex items-center gap-2.5" aria-label="A Portamóvel Serralheria">
-          <img src="/images/logo.png" alt="A Portamóvel Serralheria" class="h-9 w-auto" width="36" height="36" />
+        <NuxtLink to="/" class="flex items-center gap-2.5" aria-label="APORTASEG">
+          <img src="/images/logo.webp" alt="APORTASEG" class="h-9 w-auto" width="36" height="36" />
           <span class="leading-none">
-            <span class="block text-base sm:text-lg font-extrabold text-[#09357a]">A Portamóvel</span>
-            <span class="block text-[10px] font-extrabold tracking-widest uppercase text-[#b91c1c] mt-0.5">Serralheria</span>
+            <span class="block text-base sm:text-lg font-black font-display text-[#0a2d61]">APORTASEG</span>
+            <span class="block text-[10px] font-extrabold tracking-widest uppercase text-[#0b7a1f] mt-0.5">Serralheria</span>
           </span>
         </NuxtLink>
         <div class="hidden sm:block">
@@ -202,7 +202,7 @@ const faqs = [
               Só condomínios · Capital de SP
             </span>
 
-            <h1 class="text-[28px] sm:text-5xl font-black leading-[1.08] tracking-tight text-[#09357a]">
+            <h1 class="text-[28px] sm:text-5xl font-black leading-[1.08] tracking-tight text-[#0a2d61]">
               Portão do condomínio quebrado ou aberto?
               <span class="block text-red-700">Técnico no local em até 6 horas.</span>
             </h1>
@@ -225,14 +225,14 @@ const faqs = [
       </section>
 
       <!-- PROVAS DE CONFIANÇA -->
-      <section class="bg-white border-b border-slate-200" aria-label="Por que a Portamóvel">
+      <section class="bg-white border-b border-slate-200" aria-label="Por que a APORTASEG">
         <div class="max-w-6xl mx-auto px-4 sm:px-6 py-6 sm:py-8 grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
           <div v-for="item in trust" :key="item.title" class="flex items-start gap-3">
-            <span class="w-10 h-10 rounded-xl bg-blue-50 text-[#09357a] flex items-center justify-center shrink-0">
+            <span class="w-10 h-10 rounded-xl bg-blue-50 text-[#0a2d61] flex items-center justify-center shrink-0">
               <component :is="item.icon" class="w-5 h-5" aria-hidden="true" />
             </span>
             <div>
-              <p class="text-sm font-extrabold text-[#09357a] leading-tight">{{ item.title }}</p>
+              <p class="text-sm font-extrabold text-[#0a2d61] leading-tight">{{ item.title }}</p>
               <p class="text-xs text-slate-600 leading-snug mt-0.5">{{ item.text }}</p>
             </div>
           </div>
@@ -243,7 +243,7 @@ const faqs = [
       <section id="emergencia" class="scroll-mt-20 bg-red-50 border-b border-red-100">
         <div class="max-w-6xl mx-auto px-4 sm:px-6 py-10 sm:py-14 grid lg:grid-cols-2 gap-8 items-center">
           <div class="space-y-4">
-            <span class="inline-flex items-center gap-2 text-xs font-extrabold uppercase tracking-wider text-[#b91c1c]">
+            <span class="inline-flex items-center gap-2 text-xs font-extrabold uppercase tracking-wider text-[#0b7a1f]">
               <Siren class="w-4 h-4" aria-hidden="true" /> Emergência
             </span>
             <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 leading-tight">
@@ -271,11 +271,11 @@ const faqs = [
       <section id="servicos" class="scroll-mt-20 bg-slate-50 py-12 sm:py-16">
         <div class="max-w-6xl mx-auto px-4 sm:px-6">
           <div class="max-w-2xl mb-8 sm:mb-10">
-            <span class="text-xs font-extrabold uppercase tracking-wider text-[#09357a]">O que fazemos</span>
-            <h2 class="text-2xl sm:text-3xl font-extrabold text-[#09357a] mt-1.5 leading-tight">
+            <span class="text-xs font-extrabold uppercase tracking-wider text-[#0a2d61]">O que fazemos</span>
+            <h2 class="text-2xl sm:text-3xl font-extrabold text-[#0a2d61] mt-1.5 leading-tight">
               Manutenção e recuperação de portões e gradis de condomínio
             </h2>
-            <div class="w-16 h-1 bg-[#b91c1c] rounded-full mt-3" />
+            <div class="w-16 h-1 bg-[#f6c20a] rounded-full mt-3" />
           </div>
           <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6">
             <article
@@ -285,11 +285,11 @@ const faqs = [
             >
               <img :src="s.image" :alt="s.alt" class="h-40 w-full object-cover" loading="lazy" width="480" height="320" />
               <div class="p-4 sm:p-5 flex-1 flex flex-col">
-                <h3 class="text-base font-extrabold text-[#09357a] leading-snug">{{ s.title }}</h3>
+                <h3 class="text-base font-extrabold text-[#0a2d61] leading-snug">{{ s.title }}</h3>
                 <p class="text-sm text-slate-600 leading-relaxed mt-1.5 flex-1">{{ s.text }}</p>
                 <button
                   type="button"
-                  class="mt-4 inline-flex items-center gap-1.5 text-sm font-extrabold text-[#b91c1c] hover:text-[#991b1b] min-h-[44px] self-start"
+                  class="mt-4 inline-flex items-center gap-1.5 text-sm font-extrabold text-[#0b7a1f] hover:text-[#076a10] min-h-[44px] self-start"
                   @click="openQuote(s.title, s.slug)"
                 >
                   Pedir orçamento <ArrowRight class="w-4 h-4" aria-hidden="true" />
@@ -303,10 +303,10 @@ const faqs = [
       <!-- COMO FUNCIONA -->
       <section id="como-funciona" class="scroll-mt-20 bg-white py-12 sm:py-16">
         <div class="max-w-6xl mx-auto px-4 sm:px-6">
-          <h2 class="text-2xl sm:text-3xl font-extrabold text-[#09357a] text-center">Como funciona</h2>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-[#0a2d61] text-center">Como funciona</h2>
           <ol class="mt-8 grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
             <li v-for="(step, i) in steps" :key="step.title" class="relative rounded-2xl border border-slate-200 bg-slate-50 p-5">
-              <span class="w-9 h-9 rounded-full bg-[#09357a] text-white font-extrabold flex items-center justify-center text-sm">{{ i + 1 }}</span>
+              <span class="w-9 h-9 rounded-full bg-[#0a2d61] text-white font-extrabold flex items-center justify-center text-sm">{{ i + 1 }}</span>
               <h3 class="mt-3 text-base font-extrabold text-slate-900">{{ step.title }}</h3>
               <p class="mt-1 text-sm text-slate-600 leading-relaxed">{{ step.text }}</p>
             </li>
@@ -319,7 +319,7 @@ const faqs = [
         <div class="max-w-5xl mx-auto px-4 sm:px-6 space-y-6">
           <div class="text-center space-y-2">
             <p class="text-xs font-bold uppercase tracking-wider text-blue-600">Equipe e veículos próprios</p>
-            <h2 class="text-2xl sm:text-3xl font-extrabold text-[#09357a] leading-tight">
+            <h2 class="text-2xl sm:text-3xl font-extrabold text-[#0a2d61] leading-tight">
               Por isso chegamos rápido: a frota é nossa
             </h2>
             <p class="text-sm sm:text-base text-slate-600 max-w-2xl mx-auto leading-relaxed">
@@ -329,7 +329,7 @@ const faqs = [
           <figure class="rounded-2xl overflow-hidden shadow-xl ring-1 ring-slate-200 bg-white">
             <img
               src="/images/real_fleet.jpg"
-              alt="Frota de veículos e motos da A Portamóvel estacionada, com a identidade visual da empresa"
+              alt="Frota de veículos e motos da APORTASEG estacionada, com a identidade visual da empresa"
               class="w-full h-auto"
               width="1024"
               height="576"
@@ -341,7 +341,7 @@ const faqs = [
       </section>
 
       <!-- CONTRATO PREVENTIVO -->
-      <section class="bg-gradient-to-b from-slate-900 via-[#07285c] to-slate-900 text-white py-12 sm:py-16">
+      <section class="bg-gradient-to-b from-slate-900 via-[#071f45] to-slate-900 text-white py-12 sm:py-16">
         <div class="max-w-4xl mx-auto px-4 sm:px-6 text-center space-y-5">
           <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-blue-500/20 border border-blue-400/30 text-blue-200 text-xs font-bold uppercase tracking-wider">
             <Wrench class="w-3.5 h-3.5" aria-hidden="true" /> Manutenção preventiva
@@ -356,7 +356,7 @@ const faqs = [
           <div class="flex flex-col sm:flex-row gap-3 justify-center pt-1">
             <button
               type="button"
-              class="inline-flex items-center justify-center gap-2 rounded-xl bg-white text-[#09357a] hover:bg-blue-50 font-extrabold px-6 py-3.5 min-h-[52px] shadow-lg"
+              class="inline-flex items-center justify-center gap-2 rounded-xl bg-white text-[#0a2d61] hover:bg-blue-50 font-extrabold px-6 py-3.5 min-h-[52px] shadow-lg"
               @click="openQuote('Contrato de Manutenção Preventiva', 'contrato-manutencao-preventiva')"
             >
               Receber proposta do contrato <ArrowRight class="w-4 h-4" aria-hidden="true" />
@@ -378,12 +378,12 @@ const faqs = [
       <!-- FAQ -->
       <section id="faq" class="scroll-mt-20 bg-white py-12 sm:py-16">
         <div class="max-w-3xl mx-auto px-4 sm:px-6">
-          <h2 class="text-2xl sm:text-3xl font-extrabold text-[#09357a] text-center">Perguntas frequentes</h2>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-[#0a2d61] text-center">Perguntas frequentes</h2>
           <div class="mt-8 divide-y divide-slate-200 border-y border-slate-200">
             <details v-for="f in faqs" :key="f.q" class="group py-4">
               <summary class="flex items-center justify-between gap-4 cursor-pointer list-none text-sm sm:text-base font-bold text-slate-900 min-h-[44px]">
                 {{ f.q }}
-                <span class="text-[#b91c1c] text-xl leading-none transition-transform group-open:rotate-45" aria-hidden="true">+</span>
+                <span class="text-[#0b7a1f] text-xl leading-none transition-transform group-open:rotate-45" aria-hidden="true">+</span>
               </summary>
               <p class="mt-2 text-sm text-slate-600 leading-relaxed">{{ f.a }}</p>
             </details>
@@ -392,7 +392,7 @@ const faqs = [
       </section>
 
       <!-- CTA FINAL -->
-      <section class="bg-[#09357a] text-white py-12 sm:py-14">
+      <section class="bg-[#0a2d61] text-white py-12 sm:py-14">
         <div class="max-w-3xl mx-auto px-4 sm:px-6 text-center space-y-5">
           <ShieldCheck class="w-10 h-10 mx-auto text-blue-200" aria-hidden="true" />
           <h2 class="text-2xl sm:text-3xl font-extrabold leading-tight">Portão do condomínio com problema?</h2>
@@ -413,7 +413,7 @@ const faqs = [
 
     <!-- Rodapé mínimo -->
     <footer class="bg-slate-900 text-slate-300 text-xs py-8 px-4 text-center space-y-2">
-      <p class="font-bold text-white">A Portamóvel Serralheria · Desde 1986</p>
+      <p class="font-bold text-white">APORTASEG · Desde 1986</p>
       <p class="flex items-center justify-center gap-1.5"><MapPin class="w-3.5 h-3.5" aria-hidden="true" /> Rua Manoel Ramos, 26 — Freguesia do Ó, São Paulo</p>
       <p class="flex items-center justify-center gap-1.5"><Clock class="w-3.5 h-3.5" aria-hidden="true" /> Técnico em até 6 horas · Atendimento comercial das 7h às 16h</p>
       <p class="flex items-center justify-center gap-3">

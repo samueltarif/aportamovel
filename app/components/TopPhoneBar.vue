@@ -5,7 +5,7 @@ const { trackWhatsAppClick, trackPhoneClick } = useAnalytics()
 </script>
 
 <template>
-  <div class="bg-[#002d6b] text-white border-b border-blue-900/40">
+  <div class="bg-[#071f45] text-white border-b border-blue-900/40">
     <!-- Mobile: WhatsApp primary + phones folded -->
     <div class="sm:hidden px-3 sm:px-4 py-1.5 sm:py-2 flex items-center justify-between gap-1.5 sm:gap-2">
       <!-- WhatsApp CTA - primary on mobile -->

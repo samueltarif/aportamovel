@@ -13,7 +13,7 @@ definePageMeta({
   middleware: 'gestao',
 })
 
-useHead({ title: 'Campanha Google Ads - A Portamóvel' })
+useHead({ title: 'Campanha Google Ads - APORTASEG' })
 
 const { adminData } = useAdminState()
 const isAdmin = computed(() => adminData.value?.role === 'admin')
@@ -103,7 +103,7 @@ function fmtDate(iso: string) {
 }
 
 function waLink(phone: string) {
-  const text = 'Olá! Aqui é da A Portamóvel. Recebemos seu contato pelo site sobre o portão do condomínio.'
+  const text = 'Olá! Aqui é da APORTASEG. Recebemos seu contato pelo site sobre o portão do condomínio.'
   return `https://wa.me/55${normalizeBrPhone(phone)}?text=${encodeURIComponent(text)}`
 }
 
@@ -188,7 +188,7 @@ const periods: { id: Period, label: string }[] = [
             :key="p.id"
             type="button"
             class="px-3 py-1.5 rounded-lg text-xs font-semibold"
-            :class="period === p.id ? 'bg-[#09357a] text-white' : 'text-gray-600 hover:bg-gray-100'"
+            :class="period === p.id ? 'bg-[#0a2d61] text-white' : 'text-gray-600 hover:bg-gray-100'"
             @click="period = p.id"
           >
             {{ p.label }}
@@ -290,7 +290,7 @@ const periods: { id: Period, label: string }[] = [
           </p>
           <button
             type="button"
-            class="w-full h-10 rounded-lg bg-[#09357a] hover:bg-[#07285c] disabled:opacity-50 text-white text-xs font-bold inline-flex items-center justify-center gap-2"
+            class="w-full h-10 rounded-lg bg-[#0a2d61] hover:bg-[#071f45] disabled:opacity-50 text-white text-xs font-bold inline-flex items-center justify-center gap-2"
             :disabled="!exportable.length"
             @click="exportCsv"
           >

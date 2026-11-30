@@ -79,7 +79,7 @@ const formatDate = (isoStr?: string | null) => {
 
       <button
         type="button"
-        class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg border border-slate-200 bg-slate-50 text-slate-700 text-xs font-semibold hover:bg-slate-100 hover:text-[#09357a] transition-colors"
+        class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg border border-slate-200 bg-slate-50 text-slate-700 text-xs font-semibold hover:bg-slate-100 hover:text-[#0a2d61] transition-colors"
         @click="emit('selectUser', user)"
       >
         <Eye class="h-3.5 w-3.5" />

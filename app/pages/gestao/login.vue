@@ -28,7 +28,7 @@ onMounted(async () => {
 })
 
 useHead({
-  title: 'Login — Painel Administrativo | A Portamóvel',
+  title: 'Login — Painel Administrativo | APORTASEG',
   meta: [
     { name: 'robots', content: 'noindex, nofollow' },
   ],
@@ -38,11 +38,11 @@ useHead({
 <template>
   <div class="w-full max-w-md">
     <Card class="shadow-xl shadow-slate-900/5 border border-slate-200/80 bg-white rounded-2xl overflow-hidden relative">
-      <!-- Linha de destaque no topo do Card com Azul (#09357a) e Vermelho (#b91c1c) -->
-      <div class="h-1.5 w-full bg-gradient-to-r from-[#09357a] via-[#09357a] to-[#b91c1c]" />
+      <!-- Linha de destaque no topo do Card com Azul (#0a2d61) e Vermelho (#b91c1c) -->
+      <div class="h-1.5 w-full bg-gradient-to-r from-[#0b7a1f] via-[#f6c20a] to-[#0a2d61]" />
 
       <CardHeader class="text-center pb-2 pt-6">
-        <CardTitle class="text-2xl font-bold text-[#09357a]">
+        <CardTitle class="text-2xl font-bold text-[#0a2d61]">
           Acesso Administrativo
         </CardTitle>
         <CardDescription class="text-slate-500 font-medium">

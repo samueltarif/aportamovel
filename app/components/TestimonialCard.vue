@@ -12,7 +12,7 @@
     </div>
 
     <div class="relative z-10 border-t border-blue-100/80 pt-4">
-      <h4 class="text-xs font-bold text-[#09357a] uppercase tracking-wider">
+      <h4 class="text-xs font-bold text-[#0a2d61] uppercase tracking-wider">
         {{ author }}
       </h4>
     </div>

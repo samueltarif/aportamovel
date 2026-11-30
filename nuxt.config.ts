@@ -107,8 +107,8 @@ export default defineNuxtConfig({
   app: {
     head: {
       link: [
-        { rel: 'icon', type: 'image/png', href: '/images/logo.png' },
-        { rel: 'apple-touch-icon', href: '/images/logo.png' },
+        { rel: 'icon', type: 'image/png', href: '/images/logo-192.png' },
+        { rel: 'apple-touch-icon', href: '/apple-touch-icon.png' },
       ],
     },
   },

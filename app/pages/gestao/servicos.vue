@@ -101,7 +101,7 @@ async function handleConfirmArchive() {
 
       <button
         type="button"
-        class="inline-flex items-center justify-center space-x-2 px-5 py-2.5 rounded-xl bg-[#09357a] hover:bg-[#07285c] text-white text-xs font-bold uppercase tracking-wider transition-all shadow-sm"
+        class="inline-flex items-center justify-center space-x-2 px-5 py-2.5 rounded-xl bg-[#0a2d61] hover:bg-[#071f45] text-white text-xs font-bold uppercase tracking-wider transition-all shadow-sm"
         @click="openNewModal"
       >
         <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4"/></svg>
@@ -110,7 +110,7 @@ async function handleConfirmArchive() {
     </div>
 
     <div v-if="loading && services.length === 0" class="py-16 text-center">
-      <div class="inline-block w-8 h-8 border-4 border-[#09357a] border-t-transparent rounded-full animate-spin" />
+      <div class="inline-block w-8 h-8 border-4 border-[#0a2d61] border-t-transparent rounded-full animate-spin" />
     </div>
 
     <div v-else>

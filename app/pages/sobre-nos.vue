@@ -38,7 +38,7 @@ import AppFooter from '~/components/AppFooter.vue'
 import EmergencyModal from '~/components/EmergencyModal.vue'
 
 useHead({
-  title: 'Sobre Nós - A Portamóvel Segurança Tecnológica',
+  title: 'Sobre Nós - APORTASEG Segurança Tecnológica',
   meta: [
     {
       name: 'description',

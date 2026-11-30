@@ -30,15 +30,15 @@ const visibleNavItems = computed(() => {
     <div class="h-16 px-4 flex items-center justify-between border-b border-slate-100">
       <NuxtLink to="/gestao" class="flex items-center gap-2.5 overflow-hidden group">
         <img
-          src="/images/logo.png"
-          alt="A Portamóvel"
+          src="/images/logo.webp"
+          alt="APORTASEG"
           class="h-8 w-auto object-contain shrink-0 transition-transform group-hover:scale-105"
           width="32"
           height="32"
         />
         <div v-if="!isSidebarCollapsed" class="flex flex-col leading-none">
-          <span class="text-sm font-extrabold text-[#09357a] tracking-tight">A Portamóvel</span>
-          <span class="text-[10px] font-bold text-[#b91c1c] tracking-wider uppercase mt-0.5">
+          <span class="text-sm font-black font-display text-[#0a2d61] tracking-tight">APORTASEG</span>
+          <span class="text-[10px] font-bold text-[#0b7a1f] tracking-wider uppercase mt-0.5">
             Painel Admin
           </span>
         </div>
@@ -47,7 +47,7 @@ const visibleNavItems = computed(() => {
       <!-- Botão de recolher/expandir -->
       <button
         type="button"
-        class="h-7 w-7 rounded-lg border border-slate-200/80 bg-slate-50 text-slate-500 hover:bg-slate-100 hover:text-slate-800 flex items-center justify-center transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#09357a]"
+        class="h-7 w-7 rounded-lg border border-slate-200/80 bg-slate-50 text-slate-500 hover:bg-slate-100 hover:text-slate-800 flex items-center justify-center transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0a2d61]"
         :aria-label="isSidebarCollapsed ? 'Expandir menu lateral' : 'Recolher menu lateral'"
         @click="toggleSidebar"
       >
@@ -73,7 +73,7 @@ const visibleNavItems = computed(() => {
           href="/"
           target="_blank"
           rel="noopener noreferrer"
-          class="flex items-center gap-3 px-3 py-2.5 rounded-xl text-xs font-semibold text-slate-600 hover:bg-slate-100 hover:text-[#09357a] transition-all"
+          class="flex items-center gap-3 px-3 py-2.5 rounded-xl text-xs font-semibold text-slate-600 hover:bg-slate-100 hover:text-[#0a2d61] transition-all"
           :class="isSidebarCollapsed ? 'justify-center px-0 h-10 w-10 mx-auto' : ''"
         >
           <ExternalLink class="h-4 w-4 shrink-0 text-slate-500" aria-hidden="true" />
@@ -106,7 +106,7 @@ const visibleNavItems = computed(() => {
 
         <button
           type="button"
-          class="h-8 w-8 rounded-lg border border-red-200 text-[#b91c1c] hover:bg-red-50 flex items-center justify-center transition-colors shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#b91c1c]"
+          class="h-8 w-8 rounded-lg border border-green-200 text-[#0b7a1f] hover:bg-green-50 flex items-center justify-center transition-colors shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0b7a1f]"
           :disabled="isLoggingOut"
           aria-label="Encerrar sessão"
           title="Encerrar sessão"
@@ -120,7 +120,7 @@ const visibleNavItems = computed(() => {
       <div v-else class="flex justify-center">
         <button
           type="button"
-          class="h-9 w-9 rounded-lg border border-red-200 text-[#b91c1c] hover:bg-red-50 flex items-center justify-center transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#b91c1c]"
+          class="h-9 w-9 rounded-lg border border-green-200 text-[#0b7a1f] hover:bg-green-50 flex items-center justify-center transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0b7a1f]"
           :disabled="isLoggingOut"
           aria-label="Encerrar sessão"
           title="Encerrar sessão"

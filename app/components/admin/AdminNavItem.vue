@@ -24,11 +24,11 @@ const isActive = computed(() => isNavItemActive(props.item, route.path))
       v-if="!item.disabled"
       :to="item.to"
       :aria-current="isActive ? 'page' : undefined"
-      class="flex w-full items-center gap-3 px-3 py-2.5 rounded-xl text-xs font-semibold transition-all duration-150 relative select-none cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#09357a]"
+      class="flex w-full items-center gap-3 px-3 py-2.5 rounded-xl text-xs font-semibold transition-all duration-150 relative select-none cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0a2d61]"
       :class="[
         isActive
-          ? 'bg-[#09357a] text-white font-bold shadow-xs'
-          : 'text-slate-600 hover:bg-slate-100 hover:text-[#09357a]',
+          ? 'bg-[#0a2d61] text-white font-bold shadow-xs'
+          : 'text-slate-600 hover:bg-slate-100 hover:text-[#0a2d61]',
         collapsed ? 'justify-center px-0 h-10 w-10 mx-auto' : '',
       ]"
       @click="$emit('navigate')"
@@ -36,7 +36,7 @@ const isActive = computed(() => isNavItemActive(props.item, route.path))
       <component
         :is="item.icon"
         class="h-4 w-4 shrink-0 pointer-events-none"
-        :class="isActive ? 'text-white' : 'text-slate-500 group-hover/nav:text-[#09357a]'"
+        :class="isActive ? 'text-white' : 'text-slate-500 group-hover/nav:text-[#0a2d61]'"
         aria-hidden="true"
       />
 

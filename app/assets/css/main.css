@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Montserrat:wght@600;700;800;900&display=swap');
 
 @tailwind base;
 @tailwind components;
@@ -6,10 +6,13 @@
 
 @layer base {
   :root {
-    /* Identidade A Portamóvel */
-    --brand-blue: 213 85% 26%;        /* #09357a */
-    --brand-blue-dark: 213 100% 21%;  /* #002d6b */
-    --brand-red: 0 76% 42%;           /* #b91c1c */
+    /* Identidade APORTASEG (cores do logotipo) */
+    --brand-blue: 215 81% 21%;        /* #0a2d61 azul-marinho */
+    --brand-blue-dark: 216 73% 15%;   /* #071f45 */
+    --brand-green: 129 83% 26%;       /* #0b7a1f verde */
+    --brand-green-dark: 125 83% 24%;  /* #076a10 */
+    --brand-yellow: 46 92% 50%;       /* #f6c20a amarelo */
+    --brand-red: 0 76% 42%;           /* #b91c1c (só emergência e erros) */
 
     /* shadcn-vue CSS variables */
     --background: 0 0% 100%;
@@ -18,10 +21,10 @@
     --card-foreground: 222 47% 11%;
     --popover: 0 0% 100%;
     --popover-foreground: 222 47% 11%;
-    --primary: 213 85% 26%;
+    --primary: 215 81% 21%;
     --primary-foreground: 0 0% 100%;
     --secondary: 213 30% 94%;
-    --secondary-foreground: 213 85% 26%;
+    --secondary-foreground: 215 81% 21%;
     --muted: 210 40% 96%;
     --muted-foreground: 215 16% 47%;
     --accent: 210 40% 96%;
@@ -30,7 +33,7 @@
     --destructive-foreground: 0 0% 100%;
     --border: 214 32% 91%;
     --input: 214 32% 91%;
-    --ring: 213 85% 26%;
+    --ring: 215 81% 21%;
     --radius: 0.5rem;
   }
 
@@ -44,6 +47,12 @@
     font-family: 'Inter', system-ui, sans-serif;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
+  }
+
+  /* Títulos no estilo do logotipo: letras geométricas e pesadas */
+  h1, h2, h3, .font-display {
+    font-family: 'Montserrat', 'Inter', system-ui, sans-serif;
+    letter-spacing: -0.01em;
   }
 
   /* Acessibilidade: respeita prefers-reduced-motion */

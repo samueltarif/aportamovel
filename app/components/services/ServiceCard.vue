@@ -46,7 +46,7 @@ function getWhatsappUrl(serviceTitle: string): string {
     <div class="relative z-10 -mt-6 mx-auto">
       <div
         class="w-12 h-12 rounded-full flex items-center justify-center border-2 border-white shadow-md group-hover:scale-110 transition-all duration-300"
-        :class="service.accent_variant === 'red' ? 'bg-[#b91c1c] text-white' : 'bg-[#09357a] text-white group-hover:bg-[#b91c1c]'"
+        :class="service.accent_variant === 'red' ? 'bg-[#0b7a1f] text-white' : 'bg-[#0a2d61] text-white group-hover:bg-[#0b7a1f]'"
       >
         <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24" aria-hidden="true">
           <path :d="getServiceIconSvg(service.icon_key)" />
@@ -56,11 +56,11 @@ function getWhatsappUrl(serviceTitle: string): string {
 
     <!-- Conteúdo do Card -->
     <div class="p-5 sm:p-6 text-center flex flex-col justify-between flex-1 space-y-3">
-      <h3 class="text-xs sm:text-sm lg:text-base font-extrabold text-[#09357a] group-hover:text-[#b91c1c] transition-colors duration-300 uppercase tracking-tight leading-snug">
+      <h3 class="text-xs sm:text-sm lg:text-base font-extrabold text-[#0a2d61] group-hover:text-[#0b7a1f] transition-colors duration-300 uppercase tracking-tight leading-snug">
         {{ service.name }}
       </h3>
 
-      <div class="w-10 h-0.5 bg-[#b91c1c] mx-auto" aria-hidden="true" />
+      <div class="w-10 h-0.5 bg-[#f6c20a] mx-auto" aria-hidden="true" />
 
       <p class="text-xs sm:text-sm text-slate-600 font-medium leading-relaxed">
         {{ service.short_description }}
@@ -70,7 +70,7 @@ function getWhatsappUrl(serviceTitle: string): string {
       <div class="pt-3 border-t border-slate-100 flex flex-col sm:flex-row items-center gap-2">
         <button
           type="button"
-          class="w-full flex-1 inline-flex items-center justify-center space-x-1.5 px-3 py-2.5 rounded-xl bg-[#09357a] hover:bg-[#07285c] text-white font-bold text-xs uppercase tracking-wider transition-all shadow-xs active:scale-95 min-h-[44px]"
+          class="w-full flex-1 inline-flex items-center justify-center space-x-1.5 px-3 py-2.5 rounded-xl bg-[#0a2d61] hover:bg-[#071f45] text-white font-bold text-xs uppercase tracking-wider transition-all shadow-xs active:scale-95 min-h-[44px]"
           @click="$emit('request-quote', service)"
         >
           <span>Solicitar Orçamento</span>
@@ -82,11 +82,11 @@ function getWhatsappUrl(serviceTitle: string): string {
         <NuxtLink
           v-if="service.has_publications"
           :to="`/servicos?categoria=${service.slug}#trabalhos-realizados`"
-          class="w-full sm:w-auto inline-flex items-center justify-center space-x-1 px-3 py-2.5 rounded-xl bg-slate-100 hover:bg-blue-50 text-[#09357a] hover:text-[#07285c] font-bold text-xs transition-colors border border-slate-200/80 min-h-[44px]"
+          class="w-full sm:w-auto inline-flex items-center justify-center space-x-1 px-3 py-2.5 rounded-xl bg-slate-100 hover:bg-blue-50 text-[#0a2d61] hover:text-[#071f45] font-bold text-xs transition-colors border border-slate-200/80 min-h-[44px]"
           @click="$emit('view-works', service)"
         >
           <span>Trabalhos</span>
-          <span class="text-[10px] bg-[#09357a]/10 px-1.5 py-0.5 rounded-full font-extrabold">{{ service.publications_count }}</span>
+          <span class="text-[10px] bg-[#0a2d61]/10 px-1.5 py-0.5 rounded-full font-extrabold">{{ service.publications_count }}</span>
         </NuxtLink>
       </div>
     </div>
@@ -111,7 +111,7 @@ function getWhatsappUrl(serviceTitle: string): string {
 
     <div class="p-5 sm:p-6 flex flex-col justify-between flex-1 space-y-4">
       <div>
-        <h4 class="text-base sm:text-lg font-black text-[#09357a] group-hover:text-red-700 transition-colors uppercase tracking-tight leading-snug">
+        <h4 class="text-base sm:text-lg font-black text-[#0a2d61] group-hover:text-red-700 transition-colors uppercase tracking-tight leading-snug">
           {{ service.name }}
         </h4>
         <div class="w-12 h-1 bg-red-600 rounded-full my-3" />
@@ -135,7 +135,7 @@ function getWhatsappUrl(serviceTitle: string): string {
         <NuxtLink
           v-if="service.has_publications"
           :to="`/servicos?categoria=${service.slug}#trabalhos-realizados`"
-          class="shrink-0 inline-flex items-center justify-center px-3 py-2.5 rounded-xl bg-slate-100 hover:bg-blue-50 text-[#09357a] font-bold text-xs border border-slate-200 min-h-[44px]"
+          class="shrink-0 inline-flex items-center justify-center px-3 py-2.5 rounded-xl bg-slate-100 hover:bg-blue-50 text-[#0a2d61] font-bold text-xs border border-slate-200 min-h-[44px]"
         >
           <span>Trabalhos</span>
         </NuxtLink>

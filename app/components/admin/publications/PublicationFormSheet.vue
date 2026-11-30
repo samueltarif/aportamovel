@@ -252,30 +252,30 @@ async function handleDeleteMedia(mediaId: string) {
         <div class="space-y-4">
           <div>
             <label class="block text-xs font-bold uppercase text-slate-500 mb-1">Serviço Vinculado</label>
-            <select v-model="serviceId" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-sm bg-white focus:ring-2 focus:ring-[#09357a]/20">
+            <select v-model="serviceId" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-sm bg-white focus:ring-2 focus:ring-[#0a2d61]/20">
               <option v-for="s in services" :key="s.id" :value="s.id">{{ s.name }}</option>
             </select>
           </div>
           <div>
             <label class="block text-xs font-bold uppercase text-slate-500 mb-1">Título do Trabalho</label>
-            <input v-model="title" type="text" required class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-sm focus:ring-2 focus:ring-[#09357a]/20" @input="autoSlug" />
+            <input v-model="title" type="text" required class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-sm focus:ring-2 focus:ring-[#0a2d61]/20" @input="autoSlug" />
           </div>
           <div>
             <label class="block text-xs font-bold uppercase text-slate-500 mb-1">Slug</label>
-            <input v-model="slug" type="text" required class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-sm font-mono focus:ring-2 focus:ring-[#09357a]/20" />
+            <input v-model="slug" type="text" required class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-sm font-mono focus:ring-2 focus:ring-[#0a2d61]/20" />
           </div>
           <div>
             <label class="block text-xs font-bold uppercase text-slate-500 mb-1">Resumo Curto (para o card)</label>
-            <input v-model="summary" type="text" required class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-sm focus:ring-2 focus:ring-[#09357a]/20" />
+            <input v-model="summary" type="text" required class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-sm focus:ring-2 focus:ring-[#0a2d61]/20" />
           </div>
           <div>
             <label class="block text-xs font-bold uppercase text-slate-500 mb-1">Descrição Completa da Obra</label>
-            <textarea v-model="description" rows="4" required class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-sm focus:ring-2 focus:ring-[#09357a]/20" />
+            <textarea v-model="description" rows="4" required class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-sm focus:ring-2 focus:ring-[#0a2d61]/20" />
           </div>
           <button
             type="button"
             :disabled="isSaving || !!editingMedia"
-            class="w-full py-3 px-4 rounded-xl bg-[#09357a] hover:bg-[#07285c] text-white text-xs font-bold uppercase tracking-wider transition-all min-h-[44px] flex items-center justify-center space-x-2 active:scale-[0.99] shadow-sm cursor-pointer disabled:opacity-50"
+            class="w-full py-3 px-4 rounded-xl bg-[#0a2d61] hover:bg-[#071f45] text-white text-xs font-bold uppercase tracking-wider transition-all min-h-[44px] flex items-center justify-center space-x-2 active:scale-[0.99] shadow-sm cursor-pointer disabled:opacity-50"
             @click="handleSaveInfo"
           >
             <span v-if="isSaving" class="inline-block w-4 h-4 border-2 border-white border-t-transparent rounded-full animate-spin"></span>
@@ -313,7 +313,7 @@ async function handleDeleteMedia(mediaId: string) {
         <button
           type="button"
           :disabled="isSaving || !!editingMedia"
-          class="w-full sm:w-auto inline-flex items-center justify-center space-x-2 px-6 py-2.5 rounded-xl bg-[#09357a] hover:bg-[#07285c] text-white text-xs font-bold uppercase tracking-wider transition-all min-h-[44px] shadow-md cursor-pointer active:scale-95 disabled:opacity-50"
+          class="w-full sm:w-auto inline-flex items-center justify-center space-x-2 px-6 py-2.5 rounded-xl bg-[#0a2d61] hover:bg-[#071f45] text-white text-xs font-bold uppercase tracking-wider transition-all min-h-[44px] shadow-md cursor-pointer active:scale-95 disabled:opacity-50"
           @click="handleSaveInfo"
         >
           <span v-if="isSaving" class="inline-block w-4 h-4 border-2 border-white border-t-transparent rounded-full animate-spin"></span>
@@ -354,7 +354,7 @@ async function handleDeleteMedia(mediaId: string) {
             </button>
             <button
               type="button"
-              class="w-full sm:w-auto px-5 py-2.5 rounded-xl bg-[#09357a] hover:bg-[#07285c] text-white text-xs font-bold transition-all min-h-[42px] cursor-pointer shadow-sm"
+              class="w-full sm:w-auto px-5 py-2.5 rounded-xl bg-[#0a2d61] hover:bg-[#071f45] text-white text-xs font-bold transition-all min-h-[42px] cursor-pointer shadow-sm"
               @click="showUnsavedDialog = false"
             >
               Continuar editando

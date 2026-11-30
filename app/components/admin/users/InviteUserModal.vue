@@ -46,7 +46,7 @@ const handleClose = () => {
           <!-- Topo do Modal -->
           <div class="px-6 py-4 bg-slate-50/80 border-b border-slate-100 flex items-center justify-between">
             <div class="flex items-center gap-2.5">
-              <div class="h-8 w-8 rounded-lg bg-[#09357a]/10 flex items-center justify-center text-[#09357a]">
+              <div class="h-8 w-8 rounded-lg bg-[#0a2d61]/10 flex items-center justify-center text-[#0a2d61]">
                 <Send class="h-4 w-4" />
               </div>
               <h2 id="invite-modal-title" class="text-base font-bold text-slate-900">
@@ -80,7 +80,7 @@ const handleClose = () => {
                 type="email"
                 required
                 placeholder="exemplo@aportamovel.com.br"
-                class="w-full h-10 px-3 rounded-lg border border-slate-300 text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-[#09357a] focus:border-transparent transition-all"
+                class="w-full h-10 px-3 rounded-lg border border-slate-300 text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-[#0a2d61] focus:border-transparent transition-all"
                 :disabled="loading"
               />
             </div>
@@ -92,7 +92,7 @@ const handleClose = () => {
               <div class="grid grid-cols-2 gap-3">
                 <label
                   class="flex items-center gap-2.5 p-3 rounded-xl border cursor-pointer transition-all text-xs font-semibold"
-                  :class="role === 'editor' ? 'border-[#09357a] bg-[#09357a]/5 text-[#09357a]' : 'border-slate-200 hover:border-slate-300 text-slate-700'"
+                  :class="role === 'editor' ? 'border-[#0a2d61] bg-[#0a2d61]/5 text-[#0a2d61]' : 'border-slate-200 hover:border-slate-300 text-slate-700'"
                 >
                   <input v-model="role" type="radio" value="editor" name="role" class="sr-only" />
                   <UserCheck class="h-4 w-4 shrink-0" />
@@ -104,7 +104,7 @@ const handleClose = () => {
 
                 <label
                   class="flex items-center gap-2.5 p-3 rounded-xl border cursor-pointer transition-all text-xs font-semibold"
-                  :class="role === 'admin' ? 'border-[#09357a] bg-[#09357a]/5 text-[#09357a]' : 'border-slate-200 hover:border-slate-300 text-slate-700'"
+                  :class="role === 'admin' ? 'border-[#0a2d61] bg-[#0a2d61]/5 text-[#0a2d61]' : 'border-slate-200 hover:border-slate-300 text-slate-700'"
                 >
                   <input v-model="role" type="radio" value="admin" name="role" class="sr-only" />
                   <Shield class="h-4 w-4 shrink-0" />
@@ -128,7 +128,7 @@ const handleClose = () => {
               </button>
               <button
                 type="submit"
-                class="inline-flex items-center gap-1.5 px-4 py-2 rounded-lg bg-[#09357a] text-white text-xs font-semibold hover:bg-[#072a61] transition-colors shadow-xs disabled:opacity-50"
+                class="inline-flex items-center gap-1.5 px-4 py-2 rounded-lg bg-[#0a2d61] text-white text-xs font-semibold hover:bg-[#071f45] transition-colors shadow-xs disabled:opacity-50"
                 :disabled="loading"
               >
                 <Loader2 v-if="loading" class="h-3.5 w-3.5 animate-spin" />

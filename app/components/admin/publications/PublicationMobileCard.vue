@@ -19,7 +19,7 @@ defineEmits<{
   <div class="bg-white rounded-2xl border border-slate-200/80 p-5 shadow-xs space-y-4">
     <div class="flex items-start justify-between gap-3">
       <div>
-        <span class="text-[11px] font-bold uppercase tracking-wider text-[#09357a]">
+        <span class="text-[11px] font-bold uppercase tracking-wider text-[#0a2d61]">
           {{ (publication as any).service_name || 'Serviço' }}
         </span>
         <h4 class="font-bold text-slate-800 text-sm leading-snug mt-0.5">{{ publication.title }}</h4>

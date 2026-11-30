@@ -23,7 +23,7 @@ const roleLabel: Record<string, string> = {
       <div class="flex items-center gap-3 min-w-0">
         <button
           type="button"
-          class="lg:hidden h-9 w-9 rounded-lg border border-slate-200 text-slate-600 hover:bg-slate-100 flex items-center justify-center transition-colors shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#09357a]"
+          class="lg:hidden h-9 w-9 rounded-lg border border-slate-200 text-slate-600 hover:bg-slate-100 flex items-center justify-center transition-colors shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0a2d61]"
           aria-label="Abrir menu de navegação"
           @click="toggleMobileNav"
         >
@@ -34,7 +34,7 @@ const roleLabel: Record<string, string> = {
           <nav aria-label="Breadcrumb" class="flex items-center gap-1.5 text-xs text-slate-500">
             <span>Painel</span>
             <span class="text-slate-300">/</span>
-            <span class="font-semibold text-[#09357a] truncate">{{ activeNavItem.title }}</span>
+            <span class="font-semibold text-[#0a2d61] truncate">{{ activeNavItem.title }}</span>
           </nav>
           <h1 class="text-base font-bold text-slate-900 truncate leading-tight">
             {{ activeNavItem.title }}
@@ -52,14 +52,14 @@ const roleLabel: Record<string, string> = {
 
         <!-- Usuário autenticado (Compacto no desktop) -->
         <div v-if="adminData?.email" class="hidden md:flex items-center gap-2 px-3 py-1.5 rounded-full bg-slate-100 border border-slate-200/80 text-xs font-semibold text-slate-700">
-          <ShieldCheck class="h-3.5 w-3.5 text-[#09357a]" aria-hidden="true" />
+          <ShieldCheck class="h-3.5 w-3.5 text-[#0a2d61]" aria-hidden="true" />
           <span class="truncate max-w-[160px]">{{ adminData.email }}</span>
         </div>
 
         <!-- Ação Sair na Topbar -->
         <button
           type="button"
-          class="flex items-center gap-1.5 text-xs font-bold text-[#b91c1c] hover:bg-red-50 active:bg-red-100 border border-red-200/80 px-3 py-1.5 rounded-lg transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#b91c1c] min-h-[36px]"
+          class="flex items-center gap-1.5 text-xs font-bold text-[#0b7a1f] hover:bg-green-50 active:bg-green-100 border border-green-200/80 px-3 py-1.5 rounded-lg transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0b7a1f] min-h-[36px]"
           :disabled="isLoggingOut"
           aria-label="Encerrar sessão"
           @click="handleLogout"

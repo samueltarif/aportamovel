@@ -4,7 +4,7 @@ import { RotateCw, Search, X } from '@lucide/vue'
 import type { WhatsAppClick, WhatsAppClickListResponse, WhatsAppClickStatus } from '~~/shared/types/whatsappClicks'
 
 definePageMeta({ layout: 'gestao', middleware: 'gestao' })
-useHead({ title: 'Cliques no WhatsApp - A Portamóvel' })
+useHead({ title: 'Cliques no WhatsApp - APORTASEG' })
 
 type Period = '7' | '30' | '90' | 'all'
 type StatusFilter = 'all' | WhatsAppClickStatus
@@ -129,7 +129,7 @@ async function setStatus(c: WhatsAppClick, next: 'pending' | 'ignored') {
       </div>
       <div class="flex items-center gap-2 flex-wrap">
         <div class="flex rounded-xl border border-gray-200 bg-white p-0.5">
-          <button v-for="p in periods" :key="p.id" type="button" class="px-3 py-1.5 rounded-lg text-xs font-semibold" :class="period === p.id ? 'bg-[#09357a] text-white' : 'text-gray-600 hover:bg-gray-100'" @click="period = p.id">
+          <button v-for="p in periods" :key="p.id" type="button" class="px-3 py-1.5 rounded-lg text-xs font-semibold" :class="period === p.id ? 'bg-[#0a2d61] text-white' : 'text-gray-600 hover:bg-gray-100'" @click="period = p.id">
             {{ p.label }}
           </button>
         </div>
@@ -154,7 +154,7 @@ async function setStatus(c: WhatsAppClick, next: 'pending' | 'ignored') {
         <label class="relative w-full md:w-72">
           <span class="sr-only">Buscar código</span>
           <Search class="w-4 h-4 text-slate-400 absolute left-3 top-1/2 -translate-y-1/2" aria-hidden="true" />
-          <input v-model="code" type="text" inputmode="text" autocomplete="off" placeholder="Digite o código (ex.: 7K4QX)" class="w-full h-10 pl-9 pr-3 rounded-lg border border-slate-200 text-sm uppercase placeholder:normal-case focus:outline-none focus:ring-2 focus:ring-[#09357a]/30">
+          <input v-model="code" type="text" inputmode="text" autocomplete="off" placeholder="Digite o código (ex.: 7K4QX)" class="w-full h-10 pl-9 pr-3 rounded-lg border border-slate-200 text-sm uppercase placeholder:normal-case focus:outline-none focus:ring-2 focus:ring-[#0a2d61]/30">
         </label>
         <div class="flex rounded-lg border border-slate-200 p-0.5 self-start md:self-auto">
           <button v-for="t in statusTabs" :key="t.id" type="button" class="px-3 py-1.5 rounded-md text-xs font-semibold" :class="status === t.id ? 'bg-slate-900 text-white' : 'text-slate-600 hover:bg-slate-100'" @click="status = t.id">
@@ -186,7 +186,7 @@ async function setStatus(c: WhatsAppClick, next: 'pending' | 'ignored') {
               <NuxtLink to="/gestao/leads" class="h-9 px-3 rounded-lg border border-slate-200 hover:bg-slate-50 text-xs font-bold text-slate-700 inline-flex items-center">Ver em Leads</NuxtLink>
             </template>
             <template v-else>
-              <button type="button" class="h-9 px-3 rounded-lg bg-[#09357a] hover:bg-[#07285c] text-white text-xs font-bold" @click="openIdentify(c)">Identificar</button>
+              <button type="button" class="h-9 px-3 rounded-lg bg-[#0a2d61] hover:bg-[#071f45] text-white text-xs font-bold" @click="openIdentify(c)">Identificar</button>
               <button v-if="c.status === 'pending'" type="button" class="h-9 px-3 rounded-lg border border-slate-200 hover:bg-slate-50 text-xs font-bold text-slate-600" title="A pessoa clicou mas não mandou mensagem" @click="setStatus(c, 'ignored')">Sem conversa</button>
               <button v-else type="button" class="h-9 px-3 rounded-lg border border-slate-200 hover:bg-slate-50 text-xs font-bold text-slate-600" @click="setStatus(c, 'pending')">Reabrir</button>
             </template>
@@ -216,7 +216,7 @@ async function setStatus(c: WhatsAppClick, next: 'pending' | 'ignored') {
           <textarea v-model="form.note" maxlength="1000" rows="2" class="mt-1 w-full px-3 py-2 rounded-lg border border-slate-200 text-sm" />
         </label>
         <p v-if="formError" class="text-xs text-red-600">{{ formError }}</p>
-        <button type="submit" :disabled="saving" class="w-full h-11 rounded-lg bg-[#09357a] hover:bg-[#07285c] disabled:opacity-60 text-white text-sm font-bold">
+        <button type="submit" :disabled="saving" class="w-full h-11 rounded-lg bg-[#0a2d61] hover:bg-[#071f45] disabled:opacity-60 text-white text-sm font-bold">
           {{ saving ? 'Salvando…' : 'Salvar e criar lead' }}
         </button>
       </form>

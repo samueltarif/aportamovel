@@ -11,7 +11,7 @@ import HeroTitleModal from '~/components/admin/hero/HeroTitleModal.vue'
 import ConfirmArchiveDialog from '~/components/admin/common/ConfirmArchiveDialog.vue'
 
 definePageMeta({ layout: 'gestao', middleware: ['gestao'] })
-useHead({ title: 'Carrossel da Home - Painel Administrativo | A Portamóvel' })
+useHead({ title: 'Carrossel da Home - Painel Administrativo | APORTASEG' })
 
 const {
   slides, loading, actionLoading, availableMedia, mediaLoading, pagination, error,
@@ -146,7 +146,7 @@ async function handleConfirmDelete() {
 
         <button
           type="button"
-          class="inline-flex items-center space-x-2 px-5 py-2.5 rounded-xl bg-[#09357a] hover:bg-[#07285c] text-white text-xs font-bold uppercase tracking-wider transition-all shadow-sm cursor-pointer"
+          class="inline-flex items-center space-x-2 px-5 py-2.5 rounded-xl bg-[#0a2d61] hover:bg-[#071f45] text-white text-xs font-bold uppercase tracking-wider transition-all shadow-sm cursor-pointer"
           @click="openPicker"
         >
           <Plus class="w-4 h-4" />

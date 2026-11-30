@@ -208,7 +208,7 @@ async function submit() {
           />
 
           <p class="text-[11px] text-slate-500 leading-snug">
-            Ao enviar seu número, você concorda em ser contatado pela A Portamóvel sobre este atendimento, conforme a
+            Ao enviar seu número, você concorda em ser contatado pela APORTASEG sobre este atendimento, conforme a
             <NuxtLink to="/politica-de-privacidade" class="underline underline-offset-2">política de privacidade</NuxtLink>.
           </p>
         </form>

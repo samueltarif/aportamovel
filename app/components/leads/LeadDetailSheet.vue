@@ -85,8 +85,8 @@ const statusOptions: { value: LeadStatus; label: string }[] = [
         <div class="space-y-3">
           <h4 class="text-xs font-bold uppercase text-gray-500 tracking-wider">Dados de Contato</h4>
           <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">
-            <div class="bg-gray-50 p-3 rounded-lg"><span class="text-gray-400 block mb-0.5">Telefone</span><a :href="`tel:${lead.phone}`" class="font-bold text-[#09357a] hover:underline">{{ lead.phone }}</a></div>
-            <div class="bg-gray-50 p-3 rounded-lg"><span class="text-gray-400 block mb-0.5">Email</span><a :href="`mailto:${lead.email}`" class="font-bold text-[#09357a] hover:underline">{{ lead.email }}</a></div>
+            <div class="bg-gray-50 p-3 rounded-lg"><span class="text-gray-400 block mb-0.5">Telefone</span><a :href="`tel:${lead.phone}`" class="font-bold text-[#0a2d61] hover:underline">{{ lead.phone }}</a></div>
+            <div class="bg-gray-50 p-3 rounded-lg"><span class="text-gray-400 block mb-0.5">Email</span><a :href="`mailto:${lead.email}`" class="font-bold text-[#0a2d61] hover:underline">{{ lead.email }}</a></div>
           </div>
         </div>
 
@@ -95,7 +95,7 @@ const statusOptions: { value: LeadStatus; label: string }[] = [
           <h4 class="text-xs font-bold uppercase text-gray-500 tracking-wider">Notas Internas</h4>
           <div class="flex gap-2">
             <input v-model="newNote" type="text" placeholder="Adicionar nota..." class="flex-1 text-xs border rounded-lg px-3 py-2" @keyup.enter="handleAddNote" />
-            <button :disabled="!newNote.trim() || isSavingNote" class="px-4 py-2 bg-[#09357a] text-white text-xs font-bold rounded-lg disabled:opacity-50" @click="handleAddNote">Salvar</button>
+            <button :disabled="!newNote.trim() || isSavingNote" class="px-4 py-2 bg-[#0a2d61] text-white text-xs font-bold rounded-lg disabled:opacity-50" @click="handleAddNote">Salvar</button>
           </div>
           <div v-if="lead.notes && lead.notes.length > 0" class="space-y-2">
             <div v-for="n in lead.notes" :key="n.id" class="bg-gray-50 p-3 rounded-lg text-xs space-y-1">

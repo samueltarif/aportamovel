@@ -132,7 +132,7 @@ onBeforeUnmount(clearDrag)
 <template>
   <section class="rounded-2xl border border-blue-100 bg-blue-50/40 p-4 sm:p-6 space-y-4">
     <div>
-      <h2 class="text-lg font-bold text-[#09357a]">Trabalhos na home</h2>
+      <h2 class="text-lg font-bold text-[#0a2d61]">Trabalhos na home</h2>
       <p id="home-order-help" class="mt-1 text-sm text-slate-600">Arraste pelo ícone ao lado de cada trabalho para mudar a posição, com o mouse ou com o dedo. A ordem é salva ao soltar.</p>
       <p class="mt-2 text-xs text-slate-500">Os seis primeiros aparecem na home. Apenas trabalhos publicados de serviços ativos aparecem nesta lista.</p>
     </div>
@@ -147,14 +147,14 @@ onBeforeUnmount(clearDrag)
           <p class="text-xs font-bold" :class="index < 6 ? 'text-blue-700' : 'text-slate-500'">{{ index < 6 ? 'Aparece na home' : 'Fora dos seis primeiros' }}</p>
           <h3 class="mt-1 text-sm font-bold text-slate-800 break-words">{{ work.title }}</h3>
           <p class="text-xs text-slate-500">{{ services.find(s => s.id === work.service_id)?.name }}</p>
-          <button type="button" :disabled="saving || !!draggingId" class="mt-2 min-h-[44px] px-3 rounded-lg border border-slate-200 text-[#09357a] text-xs font-bold disabled:opacity-50 sm:hidden" @click="emit('edit', work)">Fotos, vídeos e capa</button>
+          <button type="button" :disabled="saving || !!draggingId" class="mt-2 min-h-[44px] px-3 rounded-lg border border-slate-200 text-[#0a2d61] text-xs font-bold disabled:opacity-50 sm:hidden" @click="emit('edit', work)">Fotos, vídeos e capa</button>
         </div>
-        <button type="button" :disabled="saving || !!draggingId" class="hidden sm:block shrink-0 min-h-[44px] px-3 rounded-lg border border-slate-200 text-[#09357a] text-xs font-bold disabled:opacity-50" @click="emit('edit', work)">Fotos, vídeos e capa</button>
+        <button type="button" :disabled="saving || !!draggingId" class="hidden sm:block shrink-0 min-h-[44px] px-3 rounded-lg border border-slate-200 text-[#0a2d61] text-xs font-bold disabled:opacity-50" @click="emit('edit', work)">Fotos, vídeos e capa</button>
       </li>
     </ol>
     <p v-if="message" role="status" class="text-sm font-semibold" :class="failed ? 'text-red-700' : 'text-emerald-700'">{{ message }}</p>
     <Teleport to="body">
-      <div v-if="draggingWork" aria-hidden="true" class="fixed z-[100] pointer-events-none max-w-[280px] rounded-xl bg-[#09357a] px-4 py-3 text-sm font-bold text-white shadow-xl" :style="{ left: `${Math.max(8, pointer.x - 140)}px`, top: `${pointer.y + 20}px` }">{{ draggingWork.title }}</div>
+      <div v-if="draggingWork" aria-hidden="true" class="fixed z-[100] pointer-events-none max-w-[280px] rounded-xl bg-[#0a2d61] px-4 py-3 text-sm font-bold text-white shadow-xl" :style="{ left: `${Math.max(8, pointer.x - 140)}px`, top: `${pointer.y + 20}px` }">{{ draggingWork.title }}</div>
     </Teleport>
   </section>
 </template>

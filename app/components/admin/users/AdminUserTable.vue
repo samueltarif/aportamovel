@@ -54,7 +54,7 @@ const formatDate = (isoStr?: string | null) => {
         >
           <td class="px-5 py-4 whitespace-nowrap">
             <div class="flex items-center gap-3">
-              <div class="h-9 w-9 rounded-full bg-slate-100 border border-slate-200/70 flex items-center justify-center text-slate-700 font-bold text-xs shrink-0 group-hover:bg-[#09357a]/10 group-hover:text-[#09357a] transition-colors">
+              <div class="h-9 w-9 rounded-full bg-slate-100 border border-slate-200/70 flex items-center justify-center text-slate-700 font-bold text-xs shrink-0 group-hover:bg-[#0a2d61]/10 group-hover:text-[#0a2d61] transition-colors">
                 {{ user.email.slice(0, 2).toUpperCase() }}
               </div>
               <div class="flex flex-col min-w-0">
@@ -104,7 +104,7 @@ const formatDate = (isoStr?: string | null) => {
 
             <button
               type="button"
-              class="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg border border-slate-200 bg-white text-slate-700 hover:bg-slate-50 hover:text-[#09357a] transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#09357a]"
+              class="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg border border-slate-200 bg-white text-slate-700 hover:bg-slate-50 hover:text-[#0a2d61] transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0a2d61]"
               title="Ver detalhes do administrador"
               @click="emit('selectUser', user)"
             >

@@ -117,7 +117,7 @@ async function handleUpload() {
 
         <div class="flex items-center pt-6">
           <label class="inline-flex items-center space-x-2 text-xs font-bold text-slate-700 cursor-pointer">
-            <input v-model="isCover" type="checkbox" class="rounded text-[#09357a]" />
+            <input v-model="isCover" type="checkbox" class="rounded text-[#0a2d61]" />
             <span>Definir como capa inicial</span>
           </label>
         </div>
@@ -152,7 +152,7 @@ async function handleUpload() {
 
       <div v-if="uploading" class="space-y-1">
         <div class="w-full bg-slate-200 h-2 rounded-full overflow-hidden">
-          <div class="bg-[#09357a] h-full transition-all duration-300" :style="{ width: `${progress}%` }" />
+          <div class="bg-[#0a2d61] h-full transition-all duration-300" :style="{ width: `${progress}%` }" />
         </div>
         <p class="text-[11px] text-slate-500 text-right">Enviando e validando segurança... {{ progress }}%</p>
       </div>
@@ -162,7 +162,7 @@ async function handleUpload() {
       <button
         type="submit"
         :disabled="uploading || !selectedFile"
-        class="w-full py-3 px-4 rounded-xl bg-[#09357a] hover:bg-[#07285c] text-white text-xs font-bold uppercase tracking-wider transition-all disabled:opacity-50 min-h-[44px] flex items-center justify-center space-x-2 active:scale-[0.99] shadow-sm cursor-pointer disabled:cursor-not-allowed"
+        class="w-full py-3 px-4 rounded-xl bg-[#0a2d61] hover:bg-[#071f45] text-white text-xs font-bold uppercase tracking-wider transition-all disabled:opacity-50 min-h-[44px] flex items-center justify-center space-x-2 active:scale-[0.99] shadow-sm cursor-pointer disabled:cursor-not-allowed"
       >
         <span v-if="uploading" class="inline-block w-4 h-4 border-2 border-white border-t-transparent rounded-full animate-spin"></span>
         <span>{{ uploading ? `Enviando Mídia (${progress}%)...` : 'Adicionar Mídia' }}</span>

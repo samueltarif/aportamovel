@@ -65,7 +65,7 @@ function handleReset() {
             type="text"
             maxlength="100"
             placeholder="Ex: MANUTENÇÃO PREVENTIVA DE PORTÕES"
-            class="w-full px-3 py-2 rounded-xl border border-slate-300 text-xs focus:ring-2 focus:ring-[#09357a] outline-none"
+            class="w-full px-3 py-2 rounded-xl border border-slate-300 text-xs focus:ring-2 focus:ring-[#0a2d61] outline-none"
           />
           <div class="flex justify-between items-center mt-1 text-[11px] text-slate-400">
             <span>Deixe em branco para usar o título automático.</span>
@@ -96,7 +96,7 @@ function handleReset() {
           <button
             type="button"
             :disabled="loading"
-            class="px-4 py-2 rounded-xl bg-[#09357a] hover:bg-[#07285c] text-white text-xs font-bold flex items-center gap-1.5 transition-colors shadow-xs"
+            class="px-4 py-2 rounded-xl bg-[#0a2d61] hover:bg-[#071f45] text-white text-xs font-bold flex items-center gap-1.5 transition-colors shadow-xs"
             @click="handleSave"
           >
             <Check class="w-3.5 h-3.5" />

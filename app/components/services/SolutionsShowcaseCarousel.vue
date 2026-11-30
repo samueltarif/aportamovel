@@ -228,7 +228,7 @@ onUnmounted(() => {
 
         <!-- Badge no topo da imagem -->
         <div class="absolute top-4 left-4 z-20">
-          <span class="inline-flex items-center space-x-1.5 px-3 py-1 rounded-full bg-[#b91c1c] text-white text-[10px] font-black uppercase tracking-wider shadow-md backdrop-blur-xs">
+          <span class="inline-flex items-center space-x-1.5 px-3 py-1 rounded-full bg-[#0b7a1f] text-white text-[10px] font-black uppercase tracking-wider shadow-md backdrop-blur-xs">
             <ShieldCheck class="w-3.5 h-3.5" />
             <span>{{ currentSlide.badge }}</span>
           </span>
@@ -245,10 +245,10 @@ onUnmounted(() => {
         <div class="space-y-4">
           <!-- Título do Serviço -->
           <div class="space-y-2">
-            <span class="text-[11px] font-black uppercase tracking-widest text-[#b91c1c]">
+            <span class="text-[11px] font-black uppercase tracking-widest text-[#0b7a1f]">
               Solução Técnica #{{ currentIndex + 1 }}
             </span>
-            <h3 class="text-xl sm:text-2xl font-black text-[#09357a] uppercase tracking-tight leading-tight">
+            <h3 class="text-xl sm:text-2xl font-black text-[#0a2d61] uppercase tracking-tight leading-tight">
               {{ currentSlide.title }}
             </h3>
           </div>
@@ -259,8 +259,8 @@ onUnmounted(() => {
           </p>
 
           <!-- Compromisso e Vantagens Rápidas -->
-          <div class="p-3.5 rounded-xl bg-blue-50/80 border border-blue-100 flex items-start space-x-3 text-xs text-[#09357a] font-medium">
-            <div class="w-2 h-2 rounded-full bg-[#09357a] mt-1.5 shrink-0" />
+          <div class="p-3.5 rounded-xl bg-blue-50/80 border border-blue-100 flex items-start space-x-3 text-xs text-[#0a2d61] font-medium">
+            <div class="w-2 h-2 rounded-full bg-[#0a2d61] mt-1.5 shrink-0" />
             <span>Atendimento executado por técnicos CLT próprios com garantia de durabilidade e emissão de ART quando aplicável.</span>
           </div>
         </div>
@@ -271,7 +271,7 @@ onUnmounted(() => {
             <!-- Botão WhatsApp CTA -->
             <button
               type="button"
-              class="inline-flex items-center justify-center space-x-2 px-5 py-3 rounded-xl bg-[#09357a] hover:bg-[#07285c] text-white text-xs font-bold uppercase tracking-wider transition-all shadow-md active:scale-[0.99] cursor-pointer"
+              class="inline-flex items-center justify-center space-x-2 px-5 py-3 rounded-xl bg-[#0a2d61] hover:bg-[#071f45] text-white text-xs font-bold uppercase tracking-wider transition-all shadow-md active:scale-[0.99] cursor-pointer"
               @click="handleQuoteClick(currentSlide)"
             >
               <MessageSquare class="w-4 h-4 text-emerald-400" />
@@ -281,7 +281,7 @@ onUnmounted(() => {
 
             <!-- Contador Numérico Desktop -->
             <div class="hidden lg:flex items-center space-x-2 font-mono text-sm font-bold text-slate-500 bg-white px-3 py-1.5 rounded-xl border border-slate-200 shadow-2xs">
-              <span class="text-[#09357a]">{{ String(currentIndex + 1).padStart(2, '0') }}</span>
+              <span class="text-[#0a2d61]">{{ String(currentIndex + 1).padStart(2, '0') }}</span>
               <span>/</span>
               <span>{{ String(slides.length).padStart(2, '0') }}</span>
             </div>
@@ -296,7 +296,7 @@ onUnmounted(() => {
                 :key="idx"
                 type="button"
                 class="h-2.5 rounded-full transition-all duration-300 cursor-pointer"
-                :class="currentIndex === idx ? 'bg-[#09357a] w-7' : 'bg-slate-300 hover:bg-slate-400 w-2.5'"
+                :class="currentIndex === idx ? 'bg-[#0a2d61] w-7' : 'bg-slate-300 hover:bg-slate-400 w-2.5'"
                 :aria-label="`Ir para slide ${idx + 1}`"
                 @click="goToSlide(idx)"
               />

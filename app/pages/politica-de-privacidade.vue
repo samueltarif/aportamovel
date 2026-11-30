@@ -2,7 +2,7 @@
 // Texto-base de política de privacidade (LGPD — Lei 13.709/2018).
 // Revisar com o responsável jurídico da empresa e completar o CNPJ e o e-mail do encarregado.
 useHead({
-  title: 'Política de Privacidade | A Portamóvel',
+  title: 'Política de Privacidade | APORTASEG',
   meta: [{ name: 'robots', content: 'noindex, follow' }],
 })
 
@@ -11,14 +11,14 @@ const updatedAt = 'outubro de 2026'
 
 <template>
   <main class="max-w-3xl mx-auto px-4 sm:px-6 py-12 sm:py-16 text-slate-700">
-    <h1 class="text-2xl sm:text-3xl font-extrabold text-[#09357a]">Política de Privacidade</h1>
+    <h1 class="text-2xl sm:text-3xl font-extrabold text-[#0a2d61]">Política de Privacidade</h1>
     <p class="text-xs text-slate-500 mt-2">Atualizada em {{ updatedAt }}</p>
 
     <div class="mt-8 space-y-6 text-sm sm:text-base leading-relaxed">
       <section>
         <h2 class="text-lg font-extrabold text-slate-900">1. Quem somos</h2>
         <p class="mt-2">
-          A Portamóvel Serralheria, com sede na Rua Manoel Ramos, 26, Freguesia do Ó, São Paulo/SP, é a controladora dos dados
+          APORTASEG, com sede na Rua Manoel Ramos, 26, Freguesia do Ó, São Paulo/SP, é a controladora dos dados
           pessoais tratados neste site, nos termos da Lei Geral de Proteção de Dados (Lei 13.709/2018).
         </p>
       </section>

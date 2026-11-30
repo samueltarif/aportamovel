@@ -11,7 +11,7 @@
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <!-- Hero Header -->
         <div class="max-w-3xl mb-12">
-          <h1 class="text-4xl sm:text-5xl font-extrabold text-[#09357a] tracking-tight mb-4">
+          <h1 class="text-4xl sm:text-5xl font-extrabold text-[#0a2d61] tracking-tight mb-4">
             Conexão Direta.
           </h1>
           <p class="text-base sm:text-lg text-gray-600 font-medium leading-relaxed">
@@ -52,7 +52,7 @@ import AppFooter from '~/components/AppFooter.vue'
 import EmergencyModal from '~/components/EmergencyModal.vue'
 
 useHead({
-  title: 'Contato - A Portamóvel Atendimento Direto',
+  title: 'Contato - APORTASEG Atendimento Direto',
   meta: [
     {
       name: 'description',

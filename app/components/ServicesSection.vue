@@ -29,13 +29,13 @@ function handleRequestQuote(service: PublicServiceItem) {
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <!-- Section Title -->
       <div class="text-left sm:text-center max-w-3xl mx-auto mb-10 sm:mb-12">
-        <div class="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-blue-100/70 text-[#09357a] text-xs font-bold uppercase tracking-wider mb-2.5">
+        <div class="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-blue-100/70 text-[#0a2d61] text-xs font-bold uppercase tracking-wider mb-2.5">
           <span>Especialidades Condominiais</span>
         </div>
-        <h3 class="text-2xl sm:text-3xl font-extrabold text-[#09357a] tracking-tight">
+        <h3 class="text-2xl sm:text-3xl font-extrabold text-[#0a2d61] tracking-tight">
           Serviços de Manutenção &amp; Serralheria Condominial
         </h3>
-        <div class="w-16 h-1 bg-[#b91c1c] rounded-full mx-0 sm:mx-auto mt-2.5 mb-3" />
+        <div class="w-16 h-1 bg-[#f6c20a] rounded-full mx-0 sm:mx-auto mt-2.5 mb-3" />
         <p class="text-sm sm:text-base text-slate-600 font-medium leading-relaxed">
           Soluções técnicas para preservar a segurança do seu condomínio.
         </p>
@@ -43,7 +43,7 @@ function handleRequestQuote(service: PublicServiceItem) {
 
       <!-- Loading State -->
       <div v-if="loading && services.length === 0" class="py-16 text-center">
-        <div class="inline-block w-8 h-8 border-4 border-[#09357a] border-t-transparent rounded-full animate-spin" />
+        <div class="inline-block w-8 h-8 border-4 border-[#0a2d61] border-t-transparent rounded-full animate-spin" />
       </div>
 
       <!-- 7 Main Services Grid -->

@@ -8,7 +8,7 @@ import AdminUserDetailSheet from '~/components/admin/users/AdminUserDetailSheet.
 import AdminAuditLog from '~/components/admin/users/AdminAuditLog.vue'
 
 definePageMeta({ layout: 'gestao', middleware: ['gestao'] })
-useHead({ title: 'Gestão de Administradores | Painel A Portamóvel' })
+useHead({ title: 'Gestão de Administradores | Painel APORTASEG' })
 
 const {
   users, loading, actionLoading, summary, pagination, search, selectedRole, selectedStatus, page,
@@ -92,7 +92,7 @@ const handleUpdateStatus = async (isActive: boolean) => {
           <Activity class="h-4 w-4 text-slate-500" />
           <span>Auditoria</span>
         </button>
-        <button type="button" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-[#09357a] text-white text-xs font-bold hover:bg-[#072a61] shadow-xs" @click="isInviteModalOpen = true">
+        <button type="button" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-[#0a2d61] text-white text-xs font-bold hover:bg-[#071f45] shadow-xs" @click="isInviteModalOpen = true">
           <UserPlus class="h-4 w-4" />
           <span>Convidar</span>
         </button>
@@ -128,7 +128,7 @@ const handleUpdateStatus = async (isActive: boolean) => {
     <div class="p-3 bg-white rounded-2xl border border-slate-200/80 shadow-xs flex flex-col sm:flex-row gap-2.5">
       <div class="relative flex-1">
         <Search class="absolute left-3 top-1/2 -translate-y-1/2 h-4 w-4 text-slate-400" />
-        <input v-model="search" type="text" placeholder="Buscar por e-mail…" class="w-full h-9 pl-9 pr-3 rounded-lg border border-slate-200 text-xs focus:outline-none focus:ring-2 focus:ring-[#09357a]" @input="handleSearch" />
+        <input v-model="search" type="text" placeholder="Buscar por e-mail…" class="w-full h-9 pl-9 pr-3 rounded-lg border border-slate-200 text-xs focus:outline-none focus:ring-2 focus:ring-[#0a2d61]" @input="handleSearch" />
       </div>
       <select v-model="selectedRole" class="h-9 px-3 rounded-lg border border-slate-200 text-xs bg-white text-slate-700" @change="handleSearch">
         <option value="all">Todas as funções</option>
@@ -145,7 +145,7 @@ const handleUpdateStatus = async (isActive: boolean) => {
 
     <!-- Lista / Tabela -->
     <div v-if="loading" class="py-16 flex flex-col items-center justify-center gap-2 text-slate-400">
-      <Loader2 class="h-8 w-8 animate-spin text-[#09357a]" />
+      <Loader2 class="h-8 w-8 animate-spin text-[#0a2d61]" />
       <span class="text-xs font-semibold">Carregando administradores…</span>
     </div>
     <div v-else-if="users.length === 0" class="py-16 bg-white rounded-2xl border border-slate-200 text-center text-xs text-slate-500">

@@ -7,7 +7,7 @@ const { trackWhatsAppClick, trackPhoneClick } = useAnalytics()
 <template>
   <div class="space-y-6">
     <!-- Block 1: Central de Atendimento (Dark Blue Card) -->
-    <div class="bg-[#09357a] text-white rounded-2xl p-6 shadow-md relative overflow-hidden">
+    <div class="bg-[#0a2d61] text-white rounded-2xl p-6 shadow-md relative overflow-hidden">
       <div class="flex items-center space-x-3 mb-5">
         <div class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center text-blue-200">
           <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24">
@@ -64,7 +64,7 @@ const { trackWhatsAppClick, trackPhoneClick } = useAnalytics()
     <div class="bg-blue-50/70 border border-blue-100 rounded-2xl p-6 shadow-xs">
       <!-- Location -->
       <div class="flex items-start space-x-4">
-        <div class="w-10 h-10 rounded-xl bg-white border border-blue-100 flex items-center justify-center text-[#09357a] flex-shrink-0 shadow-xs">
+        <div class="w-10 h-10 rounded-xl bg-white border border-blue-100 flex items-center justify-center text-[#0a2d61] flex-shrink-0 shadow-xs">
           <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24">
             <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/>
           </svg>
@@ -82,7 +82,7 @@ const { trackWhatsAppClick, trackPhoneClick } = useAnalytics()
     <div class="relative rounded-2xl overflow-hidden shadow-md border border-blue-100 group">
       <img
         src="/images/location_map.png"
-        alt="Mapa da Sede Operacional A Portamóvel"
+        alt="Mapa da Sede Operacional APORTASEG"
         class="w-full h-40 sm:h-44 object-cover group-hover:scale-105 transition-transform duration-500"
       />
       <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent flex items-end justify-between p-4">
@@ -90,7 +90,7 @@ const { trackWhatsAppClick, trackPhoneClick } = useAnalytics()
           href="https://maps.google.com/?q=Rua+Manoel+Ramos+26+Freguesia+do+O+Sao+Paulo"
           target="_blank"
           rel="noopener noreferrer"
-          class="px-4 py-2 bg-[#09357a] hover:bg-[#07285c] text-white text-xs font-bold rounded-lg shadow-md transition-all flex items-center space-x-2"
+          class="px-4 py-2 bg-[#0a2d61] hover:bg-[#071f45] text-white text-xs font-bold rounded-lg shadow-md transition-all flex items-center space-x-2"
         >
           <span>Visualizar no Mapa</span>
         </a>

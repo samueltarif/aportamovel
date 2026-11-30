@@ -32,7 +32,7 @@ defineProps<{
       <div class="relative z-10 -mt-5 mx-auto">
         <div
           class="w-10 h-10 rounded-full flex items-center justify-center border-2 border-white shadow-md"
-          :class="accentVariant === 'red' ? 'bg-[#b91c1c] text-white' : 'bg-[#09357a] text-white'"
+          :class="accentVariant === 'red' ? 'bg-[#0b7a1f] text-white' : 'bg-[#0a2d61] text-white'"
         >
           <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path :d="getServiceIconSvg(iconKey)"/></svg>
         </div>
@@ -40,16 +40,16 @@ defineProps<{
 
       <!-- Conteúdo -->
       <div class="p-4 text-center space-y-2">
-        <h4 class="text-xs font-extrabold text-[#09357a] uppercase tracking-tight line-clamp-1">
+        <h4 class="text-xs font-extrabold text-[#0a2d61] uppercase tracking-tight line-clamp-1">
           {{ name || 'Nome do Serviço' }}
         </h4>
-        <div class="w-8 h-0.5 bg-[#b91c1c] mx-auto" />
+        <div class="w-8 h-0.5 bg-[#f6c20a] mx-auto" />
         <p class="text-[11px] text-slate-600 font-medium line-clamp-2">
           {{ shortDescription || 'Descrição curta do serviço para exibição no card do catálogo.' }}
         </p>
 
         <div class="pt-2">
-          <span class="inline-block w-full py-1.5 rounded-lg bg-[#09357a] text-white font-bold text-[10px] uppercase">
+          <span class="inline-block w-full py-1.5 rounded-lg bg-[#0a2d61] text-white font-bold text-[10px] uppercase">
             Solicitar Orçamento
           </span>
         </div>

@@ -5,11 +5,11 @@
       <!-- TOP BLOCK: NOSSOS VALORES -->
       <div>
         <header class="mb-10 sm:mb-12 text-center sm:text-left">
-          <h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-[#09357a] tracking-tight">
+          <h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-[#0a2d61] tracking-tight">
             Nossos Valores
           </h2>
           <!-- Small red accent line -->
-          <div class="w-14 h-1 bg-[#b91c1c] rounded-full mt-3 mx-auto sm:mx-0" aria-hidden="true" />
+          <div class="w-14 h-1 bg-[#f6c20a] rounded-full mt-3 mx-auto sm:mx-0" aria-hidden="true" />
         </header>
 
         <!-- 4 Values Container -->
@@ -48,7 +48,7 @@
       </div>
 
       <!-- BOTTOM BLOCK: DEDICAÇÃO E CONFIANÇA + MISSÃO E VISÃO -->
-      <div class="bg-[#09357a] rounded-2xl p-6 sm:p-10 lg:p-12 shadow-xl text-white relative overflow-hidden">
+      <div class="bg-[#0a2d61] rounded-2xl p-6 sm:p-10 lg:p-12 shadow-xl text-white relative overflow-hidden">
         <!-- Subtitle / Header -->
         <div class="mb-8 sm:mb-10 pb-6 border-b border-blue-400/20 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
           <div>
@@ -59,7 +59,7 @@
               DEDICAÇÃO E CONFIANÇA.
             </h3>
           </div>
-          <div class="w-12 h-1 bg-[#b91c1c] rounded-full hidden sm:block" aria-hidden="true" />
+          <div class="w-12 h-1 bg-[#f6c20a] rounded-full hidden sm:block" aria-hidden="true" />
         </div>
 
         <!-- Grid for Missão & Visão -->
@@ -121,32 +121,32 @@ const values: ValueItem[] = [
     title: 'SEGURANÇA',
     description: 'Priorizamos a proteção de pessoas e patrimônios em cada solução.',
     bgClass: 'bg-blue-50 border border-blue-100',
-    iconColor: 'text-[#09357a]',
-    titleColor: 'text-[#09357a]',
+    iconColor: 'text-[#0a2d61]',
+    titleColor: 'text-[#0a2d61]',
     svgPath: 'M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm-2 16l-4-4 1.41-1.41L10 14.17l6.59-6.59L18 9l-8 8z'
   },
   {
     title: 'QUALIDADE',
     description: 'Trabalhamos com os melhores materiais, técnicas e processos para garantir resultados duradouros.',
     bgClass: 'bg-red-50 border border-red-100',
-    iconColor: 'text-[#b91c1c]',
-    titleColor: 'text-[#b91c1c]',
+    iconColor: 'text-[#0b7a1f]',
+    titleColor: 'text-[#0b7a1f]',
     svgPath: 'M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z'
   },
   {
     title: 'CONFIANÇA',
     description: 'Relacionamentos baseados em transparência, respeito e compromisso com o cliente.',
     bgClass: 'bg-blue-50 border border-blue-100',
-    iconColor: 'text-[#09357a]',
-    titleColor: 'text-[#09357a]',
+    iconColor: 'text-[#0a2d61]',
+    titleColor: 'text-[#0a2d61]',
     svgPath: 'M16 11c1.66 0 2.99-1.34 2.99-3S17.66 5 16 5c-1.66 0-3 1.34-3 3s1.34 3 3 3zm-8 0c1.66 0 2.99-1.34 2.99-3S9.66 5 8 5C6.34 5 5 6.34 5 8s1.34 3 3 3zm0 2c-2.33 0-7 1.17-7 3.5V19h14v-2.5c0-2.33-4.67-3.5-7-3.5zm8 0c-.29 0-.62.02-.97.05 1.16.84 1.97 1.97 1.97 3.45V19h6v-2.5c0-2.33-4.67-3.5-7-3.5z'
   },
   {
     title: 'AGILIDADE',
     description: 'Atendimento rápido e eficiente, com plantão 24 horas e atendimento especial em até 6 horas.',
     bgClass: 'bg-red-50 border border-red-100',
-    iconColor: 'text-[#b91c1c]',
-    titleColor: 'text-[#b91c1c]',
+    iconColor: 'text-[#0b7a1f]',
+    titleColor: 'text-[#0b7a1f]',
     svgPath: 'M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm.5-13H11v6l5.25 3.15.75-1.23-4.5-2.67z'
   }
 ]

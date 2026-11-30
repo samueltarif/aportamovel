@@ -169,7 +169,7 @@ const handleSubmit = async () => {
           <span class="text-xs font-bold uppercase tracking-wider text-blue-600 bg-blue-50 px-2.5 py-1 rounded">
             Orçamento Rápido
           </span>
-          <h3 class="text-xl sm:text-2xl font-bold text-[#09357a] mt-2 leading-tight">
+          <h3 class="text-xl sm:text-2xl font-bold text-[#0a2d61] mt-2 leading-tight">
             {{ serviceName ? `Solicitar: ${serviceName}` : 'Solicite um Orçamento' }}
           </h3>
           <p class="text-xs text-gray-500 mt-1">
@@ -211,7 +211,7 @@ const handleSubmit = async () => {
               required
               autocomplete="name"
               placeholder="Ex: João da Silva"
-              class="w-full px-3.5 py-3 border border-gray-300 rounded-xl text-base focus:ring-2 focus:ring-[#09357a] outline-none"
+              class="w-full px-3.5 py-3 border border-gray-300 rounded-xl text-base focus:ring-2 focus:ring-[#0a2d61] outline-none"
               @focus="handleFieldFocus"
             >
           </div>
@@ -225,7 +225,7 @@ const handleSubmit = async () => {
               required
               autocomplete="tel"
               placeholder="(11) 99999-9999"
-              class="w-full px-3.5 py-3 border border-gray-300 rounded-xl text-base focus:ring-2 focus:ring-[#09357a] outline-none"
+              class="w-full px-3.5 py-3 border border-gray-300 rounded-xl text-base focus:ring-2 focus:ring-[#0a2d61] outline-none"
               @focus="handleFieldFocus"
             >
           </div>
@@ -238,7 +238,7 @@ const handleSubmit = async () => {
               type="text"
               autocomplete="organization"
               placeholder="Ex: Condomínio Alpha"
-              class="w-full px-3.5 py-3 border border-gray-300 rounded-xl text-base focus:ring-2 focus:ring-[#09357a] outline-none"
+              class="w-full px-3.5 py-3 border border-gray-300 rounded-xl text-base focus:ring-2 focus:ring-[#0a2d61] outline-none"
               @focus="handleFieldFocus"
             >
           </div>
@@ -258,7 +258,7 @@ const handleSubmit = async () => {
               v-model="form.consent"
               type="checkbox"
               required
-              class="mt-1 w-4 h-4 rounded text-[#09357a] border-gray-300 focus:ring-[#09357a] cursor-pointer"
+              class="mt-1 w-4 h-4 rounded text-[#0a2d61] border-gray-300 focus:ring-[#0a2d61] cursor-pointer"
             >
             <label for="modal-consent" class="text-xs text-gray-600 leading-tight cursor-pointer">
               Li e concordo com o uso dos meus dados para o retorno desta solicitação.
@@ -271,7 +271,7 @@ const handleSubmit = async () => {
               v-if="isFallbackActive"
               :href="getWhatsAppUrl()"
               target="_blank"
-              class="inline-block px-3 py-1.5 bg-[#09357a] hover:bg-[#07285c] text-white font-bold rounded-lg transition-colors"
+              class="inline-block px-3 py-1.5 bg-[#0a2d61] hover:bg-[#071f45] text-white font-bold rounded-lg transition-colors"
             >
               Continuar pelo WhatsApp mesmo assim →
             </a>
@@ -280,7 +280,7 @@ const handleSubmit = async () => {
           <button
             type="submit"
             :disabled="isSubmitting || !form.consent"
-            class="w-full py-3.5 bg-[#09357a] text-white font-bold text-sm uppercase tracking-wider rounded-xl hover:bg-[#07285c] transition-all shadow-md mt-2 flex items-center justify-center space-x-2 min-h-[52px] disabled:opacity-50"
+            class="w-full py-3.5 bg-[#0a2d61] text-white font-bold text-sm uppercase tracking-wider rounded-xl hover:bg-[#071f45] transition-all shadow-md mt-2 flex items-center justify-center space-x-2 min-h-[52px] disabled:opacity-50"
           >
             <span>{{ isSubmitting ? 'Enviando...' : 'Enviar meus dados' }}</span>
           </button>

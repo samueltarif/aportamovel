@@ -44,10 +44,10 @@ function handleWhatsAppClick() {
 </script>
 
 <template>
-  <section id="contrato-manutencao" class="py-16 md:py-24 bg-gradient-to-b from-slate-900 via-[#07285c] to-slate-900 text-white relative overflow-hidden">
+  <section id="contrato-manutencao" class="py-16 md:py-24 bg-gradient-to-b from-slate-900 via-[#071f45] to-slate-900 text-white relative overflow-hidden">
     <!-- Subtle Background Glow -->
     <div class="absolute -top-24 -right-24 w-96 h-96 bg-blue-500/10 rounded-full blur-3xl pointer-events-none" />
-    <div class="absolute -bottom-24 -left-24 w-96 h-96 bg-[#b91c1c]/10 rounded-full blur-3xl pointer-events-none" />
+    <div class="absolute -bottom-24 -left-24 w-96 h-96 bg-[#f6c20a]/10 rounded-full blur-3xl pointer-events-none" />
 
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
@@ -71,7 +71,7 @@ function handleWhatsAppClick() {
 
           <!-- Copy Secundária -->
           <p class="text-sm sm:text-base text-blue-100/90 leading-relaxed font-normal">
-            Com o contrato de manutenção preventiva da <strong class="text-white font-bold">A Portamóvel</strong>, o condomínio recebe visitas programadas todos os meses para inspeção, acompanhamento e identificação preventiva de desgastes nos equipamentos e estruturas atendidas.
+            Com o contrato de manutenção preventiva da <strong class="text-white font-bold">APORTASEG</strong>, o condomínio recebe visitas programadas todos os meses para inspeção, acompanhamento e identificação preventiva de desgastes nos equipamentos e estruturas atendidas.
           </p>
 
           <!-- Grid dos 4 Benefícios -->
@@ -124,7 +124,7 @@ function handleWhatsAppClick() {
             <!-- CTA Principal: Solicitar Proposta -->
             <button
               type="button"
-              class="inline-flex items-center justify-center space-x-2 px-4 sm:px-6 py-3.5 sm:py-4 rounded-xl bg-[#b91c1c] hover:bg-[#991b1b] text-white text-xs sm:text-sm font-black uppercase tracking-wider transition-all shadow-xl hover:shadow-red-900/40 active:scale-[0.99] cursor-pointer min-h-[48px]"
+              class="inline-flex items-center justify-center space-x-2 px-4 sm:px-6 py-3.5 sm:py-4 rounded-xl bg-[#0b7a1f] hover:bg-[#076a10] text-white text-xs sm:text-sm font-black uppercase tracking-wider transition-all shadow-xl hover:shadow-red-900/40 active:scale-[0.99] cursor-pointer min-h-[48px]"
               @click="handleQuoteClick"
             >
               <FileCheck class="w-4 h-4" />
@@ -149,14 +149,14 @@ function handleWhatsAppClick() {
           <div class="relative rounded-3xl overflow-hidden shadow-2xl border-4 border-white/15 group">
             <img
               src="/images/services/manutencao-portoes.webp"
-              alt="Técnico da A Portamóvel realizando manutenção e vistoria preventiva em portão condominial"
+              alt="Técnico da APORTASEG realizando manutenção e vistoria preventiva em portão condominial"
               loading="lazy"
               decoding="async"
               class="w-full h-80 sm:h-[480px] object-cover object-center group-hover:scale-103 transition-transform duration-700"
             />
             <div class="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-slate-950/20 to-transparent p-6 flex flex-col justify-end">
               <!-- Selo Flutuante -->
-              <div class="inline-flex items-center space-x-1.5 px-3 py-1 rounded-full bg-[#09357a]/90 backdrop-blur-xs border border-blue-400/40 text-blue-100 text-[11px] font-extrabold uppercase tracking-wider w-fit mb-2">
+              <div class="inline-flex items-center space-x-1.5 px-3 py-1 rounded-full bg-[#0a2d61]/90 backdrop-blur-xs border border-blue-400/40 text-blue-100 text-[11px] font-extrabold uppercase tracking-wider w-fit mb-2">
                 <Clock class="w-3.5 h-3.5 text-blue-300" />
                 <span>Visitas Periódicas Mensais</span>
               </div>

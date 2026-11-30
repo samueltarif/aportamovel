@@ -3,14 +3,14 @@
     <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
       <!-- Section Title Header -->
       <div class="text-center max-w-3xl mx-auto mb-8 sm:mb-12">
-        <span class="inline-block bg-blue-50 text-[#09357a] text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full mb-3 border border-blue-100">
+        <span class="inline-block bg-blue-50 text-[#0a2d61] text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full mb-3 border border-blue-100">
           Transformação na Prática
         </span>
-        <h2 class="text-3xl sm:text-4xl font-extrabold text-[#09357a] tracking-tight">
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-[#0a2d61] tracking-tight">
           Antes &amp; Resultado Final
         </h2>
         <p class="mt-3 text-sm sm:text-base text-gray-600 font-medium leading-relaxed">
-          Veja a evolução técnica e a padronização das instalações realizadas pela equipe A Portamóvel.
+          Veja a evolução técnica e a padronização das instalações realizadas pela equipe APORTASEG.
         </p>
       </div>
 
@@ -97,7 +97,7 @@
           </div>
 
           <p class="text-xs sm:text-sm text-gray-600 leading-relaxed">
-            Portão totalmente reformado pela A Portamóvel: restauração metálica reforçada, tratamento anti-oxidação, alinhamento de guias e funcionamento automatizado seguro e silencioso.
+            Portão totalmente reformado pela APORTASEG: restauração metálica reforçada, tratamento anti-oxidação, alinhamento de guias e funcionamento automatizado seguro e silencioso.
           </p>
 
           <!-- Horizontal Video Player -->
@@ -112,7 +112,7 @@
               playsinline
               preload="auto"
               class="w-full aspect-video max-h-[520px] object-contain"
-              aria-label="Vídeo do resultado final com a padronização técnica da A Portamóvel"
+              aria-label="Vídeo do resultado final com a padronização técnica da APORTASEG"
             ></video>
           </div>
         </div>
@@ -133,7 +133,7 @@
               @click="currentSlide = 0"
               :class="[
                 'w-3 h-3 rounded-full transition-all',
-                currentSlide === 0 ? 'bg-[#09357a] w-6' : 'bg-gray-300'
+                currentSlide === 0 ? 'bg-[#0a2d61] w-6' : 'bg-gray-300'
               ]"
               aria-label="Ir para o slide 1 (Antes)"
             ></button>
@@ -141,7 +141,7 @@
               @click="currentSlide = 1"
               :class="[
                 'w-3 h-3 rounded-full transition-all',
-                currentSlide === 1 ? 'bg-[#09357a] w-6' : 'bg-gray-300'
+                currentSlide === 1 ? 'bg-[#0a2d61] w-6' : 'bg-gray-300'
               ]"
               aria-label="Ir para o slide 2 (Resultado Final)"
             ></button>
@@ -150,7 +150,7 @@
           <button
             @click="currentSlide = 1"
             :disabled="currentSlide === 1"
-            class="px-4 py-2 bg-[#09357a] hover:bg-[#07285c] disabled:opacity-40 disabled:cursor-not-allowed text-white font-bold text-xs sm:text-sm rounded-xl transition-all flex items-center space-x-1 min-h-[44px]"
+            class="px-4 py-2 bg-[#0a2d61] hover:bg-[#071f45] disabled:opacity-40 disabled:cursor-not-allowed text-white font-bold text-xs sm:text-sm rounded-xl transition-all flex items-center space-x-1 min-h-[44px]"
           >
             <span>Próximo (Resultado) ›</span>
           </button>

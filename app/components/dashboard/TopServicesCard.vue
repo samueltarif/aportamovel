@@ -50,7 +50,7 @@ const maxViews = computed(() => {
           </div>
           <div class="h-2 w-full bg-slate-100 rounded-full overflow-hidden">
             <div
-              class="h-full bg-[#09357a] rounded-full transition-all duration-500"
+              class="h-full bg-[#0a2d61] rounded-full transition-all duration-500"
               :style="{ width: `${(s.views / maxViews) * 100}%` }"
             />
           </div>

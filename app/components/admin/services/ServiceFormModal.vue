@@ -151,7 +151,7 @@ async function handleSubmit() {
             <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M10 19l-7-7m0 0l7-7m-7 7h18"/></svg>
             <span>Voltar / Cancelar</span>
           </button>
-          <button type="submit" :disabled="saving || uploading" class="px-6 py-2.5 rounded-xl bg-[#09357a] hover:bg-[#07285c] text-white text-sm font-bold shadow-md disabled:opacity-50 min-h-[42px]">
+          <button type="submit" :disabled="saving || uploading" class="px-6 py-2.5 rounded-xl bg-[#0a2d61] hover:bg-[#071f45] text-white text-sm font-bold shadow-md disabled:opacity-50 min-h-[42px]">
             {{ saving || uploading ? 'Salvando...' : 'Salvar Serviço' }}
           </button>
         </div>

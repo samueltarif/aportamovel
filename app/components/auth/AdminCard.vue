@@ -25,16 +25,16 @@ const roleLabel: Record<string, string> = {
 <template>
   <Card class="w-full max-w-md border border-slate-200/80 shadow-md bg-white rounded-xl overflow-hidden">
     <!-- Linha de acento de marca -->
-    <div class="h-1 w-full bg-gradient-to-r from-[#09357a] via-[#09357a] to-[#b91c1c]" />
+    <div class="h-1 w-full bg-gradient-to-r from-[#0b7a1f] via-[#f6c20a] to-[#0a2d61]" />
 
     <CardHeader class="pb-2 pt-5">
       <div class="flex items-center gap-3">
-        <div class="flex h-10 w-10 items-center justify-center rounded-xl bg-blue-50 text-[#09357a] border border-blue-100">
+        <div class="flex h-10 w-10 items-center justify-center rounded-xl bg-blue-50 text-[#0a2d61] border border-blue-100">
           <ShieldCheck class="h-5 w-5" aria-hidden="true" />
         </div>
         <div>
-          <CardTitle class="text-base font-bold text-[#09357a]">Acesso autorizado</CardTitle>
-          <CardDescription class="text-slate-500 text-xs">Painel Administrativo — A Portamóvel</CardDescription>
+          <CardTitle class="text-base font-bold text-[#0a2d61]">Acesso autorizado</CardTitle>
+          <CardDescription class="text-slate-500 text-xs">Painel Administrativo — APORTASEG</CardDescription>
         </div>
       </div>
     </CardHeader>
@@ -46,14 +46,14 @@ const roleLabel: Record<string, string> = {
       </div>
       <div class="rounded-xl bg-slate-50 border border-slate-100 px-4 py-3 flex flex-col gap-1">
         <span class="text-[10px] font-bold text-slate-400 uppercase tracking-wider">Perfil</span>
-        <span class="text-sm font-bold text-[#09357a]">{{ roleLabel[role] ?? role }}</span>
+        <span class="text-sm font-bold text-[#0a2d61]">{{ roleLabel[role] ?? role }}</span>
       </div>
     </CardContent>
 
     <CardFooter class="pt-2 pb-5">
       <Button
         variant="outline"
-        class="w-full border-red-200 text-[#b91c1c] hover:bg-red-50 hover:text-red-700 font-semibold"
+        class="w-full border-green-200 text-[#0b7a1f] hover:bg-green-50 hover:text-green-800 font-semibold"
         :disabled="loading"
         @click="logout"
       >

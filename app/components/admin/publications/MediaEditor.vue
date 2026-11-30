@@ -75,7 +75,7 @@ async function save() {
       <p class="text-xs text-slate-500">Foto até 10 MB ou vídeo até 100 MB. A troca preserva os textos, a posição e a definição de capa.</p>
       <p v-if="error" role="alert" class="text-xs text-red-700">{{ error }}</p>
       <div class="flex gap-2">
-        <button type="submit" class="px-4 py-3 rounded-xl bg-[#09357a] text-white text-xs font-bold disabled:opacity-50">{{ saving ? 'Salvando...' : 'Salvar mídia' }}</button>
+        <button type="submit" class="px-4 py-3 rounded-xl bg-[#0a2d61] text-white text-xs font-bold disabled:opacity-50">{{ saving ? 'Salvando...' : 'Salvar mídia' }}</button>
         <button type="button" class="px-4 py-3 rounded-xl bg-white text-xs font-bold" @click="emit('cancel')">Cancelar</button>
       </div>
     </fieldset>
